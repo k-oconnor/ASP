@@ -1,0 +1,13 @@
+{
+  "python": "3.11.9",
+  "torch": "2.5.1+cu121",
+  "transformers": "5.3.0",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "runtime_files": {
+    "transformers.models.llama.modeling_llama": "c44cb7bbd82d6128ab475d801ff3e3aeaca9356f975a1758baa78890fce19e77",
+    "transformers.masking_utils": "c3c82f7b7b6e03d3f04ba6c6c58a3dd6910623636452ec67ef70e3eb522f9fe7",
+    "transformers.cache_utils": "e4fe20ca1eeb17ea0ce7e62d1dbd0d6eab32e7072044f293612403b8e0c477fd"
+  },
+  "matches_engineering_v2_runtime": true,
+  "authorization": "User requested continuing to actual language tasks. Scope is recorded in docs/LANGUAGE_V1.md."
+}

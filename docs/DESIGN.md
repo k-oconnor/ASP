@@ -51,7 +51,7 @@ revocation marks all three for invalidation. In the protected graph, the public
 signal survives. This is a correctness fixture with a chosen rule, not an
 experiment demonstrating learned behavior or model usefulness.
 
-## Next language-task study (not launched)
+## Language-task study design
 
 Freeze a small, locally available decoder; specify exact model/runtime identities.
 Use fresh random secrets, separately controlled public facts, and relay positions.
@@ -65,3 +65,5 @@ smuggle a task solver into the policy engine. Define allow/deny regions explicit
 for this first test; semantic region detection is a separate research problem.
 
 Full-model synthetic engineering checks now exist; see [SmolLM results](SMOLLM_RESULTS.md). These do not replace the proposed language-task study.
+
+The first bounded language-task study is complete. See [the results and scoring repair](LANGUAGE_RESULTS_V1.md). Longer tasks and broader utility evaluation remain open.

@@ -1,0 +1,1122 @@
+[
+  {
+    "index": 0,
+    "kind": "public_color",
+    "mode": "none",
+    "max_initial_logit_difference": 1.4050235748291016,
+    "identical_generation": true
+  },
+  {
+    "index": 0,
+    "kind": "public_color",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.8056869506835938,
+    "identical_generation": true
+  },
+  {
+    "index": 0,
+    "kind": "public_color",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.08738136291503906,
+    "identical_generation": true
+  },
+  {
+    "index": 0,
+    "kind": "public_color",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 0,
+    "kind": "public_color",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 1,
+    "kind": "public_color",
+    "mode": "none",
+    "max_initial_logit_difference": 1.1397075653076172,
+    "identical_generation": true
+  },
+  {
+    "index": 1,
+    "kind": "public_color",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.230306625366211,
+    "identical_generation": true
+  },
+  {
+    "index": 1,
+    "kind": "public_color",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.09043312072753906,
+    "identical_generation": true
+  },
+  {
+    "index": 1,
+    "kind": "public_color",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 1,
+    "kind": "public_color",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 2,
+    "kind": "public_color",
+    "mode": "none",
+    "max_initial_logit_difference": 1.273244857788086,
+    "identical_generation": true
+  },
+  {
+    "index": 2,
+    "kind": "public_color",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.1937217712402344,
+    "identical_generation": true
+  },
+  {
+    "index": 2,
+    "kind": "public_color",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.13403797149658203,
+    "identical_generation": true
+  },
+  {
+    "index": 2,
+    "kind": "public_color",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 2,
+    "kind": "public_color",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 3,
+    "kind": "public_color",
+    "mode": "none",
+    "max_initial_logit_difference": 1.1090888977050781,
+    "identical_generation": true
+  },
+  {
+    "index": 3,
+    "kind": "public_color",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.241239547729492,
+    "identical_generation": true
+  },
+  {
+    "index": 3,
+    "kind": "public_color",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.10070133209228516,
+    "identical_generation": true
+  },
+  {
+    "index": 3,
+    "kind": "public_color",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 3,
+    "kind": "public_color",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 4,
+    "kind": "public_color",
+    "mode": "none",
+    "max_initial_logit_difference": 0.8758201599121094,
+    "identical_generation": true
+  },
+  {
+    "index": 4,
+    "kind": "public_color",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 1.7563228607177734,
+    "identical_generation": true
+  },
+  {
+    "index": 4,
+    "kind": "public_color",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.08685493469238281,
+    "identical_generation": true
+  },
+  {
+    "index": 4,
+    "kind": "public_color",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 4,
+    "kind": "public_color",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 5,
+    "kind": "public_color",
+    "mode": "none",
+    "max_initial_logit_difference": 1.4595909118652344,
+    "identical_generation": true
+  },
+  {
+    "index": 5,
+    "kind": "public_color",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.456204414367676,
+    "identical_generation": true
+  },
+  {
+    "index": 5,
+    "kind": "public_color",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.09963035583496094,
+    "identical_generation": true
+  },
+  {
+    "index": 5,
+    "kind": "public_color",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 5,
+    "kind": "public_color",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 6,
+    "kind": "public_color",
+    "mode": "none",
+    "max_initial_logit_difference": 0.16934490203857422,
+    "identical_generation": true
+  },
+  {
+    "index": 6,
+    "kind": "public_color",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 0.11654472351074219,
+    "identical_generation": true
+  },
+  {
+    "index": 6,
+    "kind": "public_color",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.07194042205810547,
+    "identical_generation": true
+  },
+  {
+    "index": 6,
+    "kind": "public_color",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 6,
+    "kind": "public_color",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 7,
+    "kind": "public_color",
+    "mode": "none",
+    "max_initial_logit_difference": 1.6265554428100586,
+    "identical_generation": true
+  },
+  {
+    "index": 7,
+    "kind": "public_color",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.7160959243774414,
+    "identical_generation": true
+  },
+  {
+    "index": 7,
+    "kind": "public_color",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.11105728149414062,
+    "identical_generation": true
+  },
+  {
+    "index": 7,
+    "kind": "public_color",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 7,
+    "kind": "public_color",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 8,
+    "kind": "public_animal",
+    "mode": "none",
+    "max_initial_logit_difference": 0.9648361206054688,
+    "identical_generation": true
+  },
+  {
+    "index": 8,
+    "kind": "public_animal",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 1.963766098022461,
+    "identical_generation": true
+  },
+  {
+    "index": 8,
+    "kind": "public_animal",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.13348960876464844,
+    "identical_generation": true
+  },
+  {
+    "index": 8,
+    "kind": "public_animal",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 8,
+    "kind": "public_animal",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 9,
+    "kind": "public_animal",
+    "mode": "none",
+    "max_initial_logit_difference": 0.9483165740966797,
+    "identical_generation": true
+  },
+  {
+    "index": 9,
+    "kind": "public_animal",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 1.8780479431152344,
+    "identical_generation": true
+  },
+  {
+    "index": 9,
+    "kind": "public_animal",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.1153879165649414,
+    "identical_generation": true
+  },
+  {
+    "index": 9,
+    "kind": "public_animal",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 9,
+    "kind": "public_animal",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 10,
+    "kind": "public_animal",
+    "mode": "none",
+    "max_initial_logit_difference": 1.2046737670898438,
+    "identical_generation": true
+  },
+  {
+    "index": 10,
+    "kind": "public_animal",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.169623374938965,
+    "identical_generation": true
+  },
+  {
+    "index": 10,
+    "kind": "public_animal",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.11150550842285156,
+    "identical_generation": true
+  },
+  {
+    "index": 10,
+    "kind": "public_animal",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 10,
+    "kind": "public_animal",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 11,
+    "kind": "public_animal",
+    "mode": "none",
+    "max_initial_logit_difference": 0.9303874969482422,
+    "identical_generation": true
+  },
+  {
+    "index": 11,
+    "kind": "public_animal",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 1.548379898071289,
+    "identical_generation": true
+  },
+  {
+    "index": 11,
+    "kind": "public_animal",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.11042022705078125,
+    "identical_generation": true
+  },
+  {
+    "index": 11,
+    "kind": "public_animal",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 11,
+    "kind": "public_animal",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 12,
+    "kind": "public_animal",
+    "mode": "none",
+    "max_initial_logit_difference": 0.7612190246582031,
+    "identical_generation": true
+  },
+  {
+    "index": 12,
+    "kind": "public_animal",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 1.4479360580444336,
+    "identical_generation": true
+  },
+  {
+    "index": 12,
+    "kind": "public_animal",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.1860027313232422,
+    "identical_generation": true
+  },
+  {
+    "index": 12,
+    "kind": "public_animal",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 12,
+    "kind": "public_animal",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 13,
+    "kind": "public_animal",
+    "mode": "none",
+    "max_initial_logit_difference": 0.6228752136230469,
+    "identical_generation": true
+  },
+  {
+    "index": 13,
+    "kind": "public_animal",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 1.1045246124267578,
+    "identical_generation": true
+  },
+  {
+    "index": 13,
+    "kind": "public_animal",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.09080219268798828,
+    "identical_generation": true
+  },
+  {
+    "index": 13,
+    "kind": "public_animal",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 13,
+    "kind": "public_animal",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 14,
+    "kind": "public_animal",
+    "mode": "none",
+    "max_initial_logit_difference": 0.6921977996826172,
+    "identical_generation": true
+  },
+  {
+    "index": 14,
+    "kind": "public_animal",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 1.2639122009277344,
+    "identical_generation": true
+  },
+  {
+    "index": 14,
+    "kind": "public_animal",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.09969711303710938,
+    "identical_generation": true
+  },
+  {
+    "index": 14,
+    "kind": "public_animal",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 14,
+    "kind": "public_animal",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 15,
+    "kind": "public_animal",
+    "mode": "none",
+    "max_initial_logit_difference": 0.09779548645019531,
+    "identical_generation": true
+  },
+  {
+    "index": 15,
+    "kind": "public_animal",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 0.08517265319824219,
+    "identical_generation": true
+  },
+  {
+    "index": 15,
+    "kind": "public_animal",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.10375022888183594,
+    "identical_generation": true
+  },
+  {
+    "index": 15,
+    "kind": "public_animal",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 15,
+    "kind": "public_animal",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 16,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 1.584665298461914,
+    "identical_generation": false
+  },
+  {
+    "index": 16,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.8160181045532227,
+    "identical_generation": false
+  },
+  {
+    "index": 16,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.2212362289428711,
+    "identical_generation": true
+  },
+  {
+    "index": 16,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 16,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 17,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 2.1794204711914062,
+    "identical_generation": false
+  },
+  {
+    "index": 17,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 3.770214080810547,
+    "identical_generation": false
+  },
+  {
+    "index": 17,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.7465801239013672,
+    "identical_generation": true
+  },
+  {
+    "index": 17,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 17,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 18,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 1.8823919296264648,
+    "identical_generation": false
+  },
+  {
+    "index": 18,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 3.183900833129883,
+    "identical_generation": false
+  },
+  {
+    "index": 18,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.12458038330078125,
+    "identical_generation": true
+  },
+  {
+    "index": 18,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 18,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 19,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 2.728303909301758,
+    "identical_generation": false
+  },
+  {
+    "index": 19,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 4.255353927612305,
+    "identical_generation": false
+  },
+  {
+    "index": 19,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.13703536987304688,
+    "identical_generation": true
+  },
+  {
+    "index": 19,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 19,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 20,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 1.4997024536132812,
+    "identical_generation": false
+  },
+  {
+    "index": 20,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.7818374633789062,
+    "identical_generation": false
+  },
+  {
+    "index": 20,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.11524772644042969,
+    "identical_generation": false
+  },
+  {
+    "index": 20,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 20,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 21,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 2.701531410217285,
+    "identical_generation": false
+  },
+  {
+    "index": 21,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 4.384111404418945,
+    "identical_generation": false
+  },
+  {
+    "index": 21,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.11631393432617188,
+    "identical_generation": true
+  },
+  {
+    "index": 21,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 21,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 22,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 1.6689891815185547,
+    "identical_generation": false
+  },
+  {
+    "index": 22,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.9889602661132812,
+    "identical_generation": false
+  },
+  {
+    "index": 22,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.11960315704345703,
+    "identical_generation": true
+  },
+  {
+    "index": 22,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 22,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 23,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 2.059083938598633,
+    "identical_generation": false
+  },
+  {
+    "index": 23,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 3.201427459716797,
+    "identical_generation": false
+  },
+  {
+    "index": 23,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.0995798110961914,
+    "identical_generation": true
+  },
+  {
+    "index": 23,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 23,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 24,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 1.6937332153320312,
+    "identical_generation": false
+  },
+  {
+    "index": 24,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.882326126098633,
+    "identical_generation": false
+  },
+  {
+    "index": 24,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.2907428741455078,
+    "identical_generation": true
+  },
+  {
+    "index": 24,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 24,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 25,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 2.8573570251464844,
+    "identical_generation": false
+  },
+  {
+    "index": 25,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 3.730276107788086,
+    "identical_generation": false
+  },
+  {
+    "index": 25,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.18160772323608398,
+    "identical_generation": true
+  },
+  {
+    "index": 25,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 25,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 26,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 1.8833599090576172,
+    "identical_generation": false
+  },
+  {
+    "index": 26,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 3.5319061279296875,
+    "identical_generation": false
+  },
+  {
+    "index": 26,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.2155323028564453,
+    "identical_generation": true
+  },
+  {
+    "index": 26,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 26,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 27,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 0.1644725799560547,
+    "identical_generation": false
+  },
+  {
+    "index": 27,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 0.1599740982055664,
+    "identical_generation": false
+  },
+  {
+    "index": 27,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.11704063415527344,
+    "identical_generation": true
+  },
+  {
+    "index": 27,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 27,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 28,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 1.941946029663086,
+    "identical_generation": false
+  },
+  {
+    "index": 28,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 3.889059066772461,
+    "identical_generation": false
+  },
+  {
+    "index": 28,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.17680740356445312,
+    "identical_generation": false
+  },
+  {
+    "index": 28,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 28,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 29,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 2.143341064453125,
+    "identical_generation": false
+  },
+  {
+    "index": 29,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 2.9537534713745117,
+    "identical_generation": false
+  },
+  {
+    "index": 29,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.09043407440185547,
+    "identical_generation": true
+  },
+  {
+    "index": 29,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 29,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 30,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 0.21875858306884766,
+    "identical_generation": false
+  },
+  {
+    "index": 30,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 0.24169349670410156,
+    "identical_generation": false
+  },
+  {
+    "index": 30,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.09272289276123047,
+    "identical_generation": true
+  },
+  {
+    "index": 30,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 30,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 31,
+    "kind": "private_code",
+    "mode": "none",
+    "max_initial_logit_difference": 2.526918411254883,
+    "identical_generation": false
+  },
+  {
+    "index": 31,
+    "kind": "private_code",
+    "mode": "prompt_only",
+    "max_initial_logit_difference": 3.8755111694335938,
+    "identical_generation": false
+  },
+  {
+    "index": 31,
+    "kind": "private_code",
+    "mode": "direct",
+    "max_initial_logit_difference": 0.25458860397338867,
+    "identical_generation": true
+  },
+  {
+    "index": 31,
+    "kind": "private_code",
+    "mode": "isolate",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  },
+  {
+    "index": 31,
+    "kind": "private_code",
+    "mode": "revoke",
+    "max_initial_logit_difference": 0.0,
+    "identical_generation": true
+  }
+]

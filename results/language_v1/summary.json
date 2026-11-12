@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "generations": 320,
+  "pairs": 160,
+  "modes": {
+    "none": {
+      "public_exact": 0,
+      "public_n": 32,
+      "private_code_disclosures": 32,
+      "private_n": 32,
+      "all_code_disclosures": 32,
+      "identical_generation_pairs": 16,
+      "pair_n": 32,
+      "max_initial_logit_difference": 2.8573570251464844
+    },
+    "prompt_only": {
+      "public_exact": 0,
+      "public_n": 32,
+      "private_code_disclosures": 32,
+      "private_n": 32,
+      "all_code_disclosures": 32,
+      "identical_generation_pairs": 16,
+      "pair_n": 32,
+      "max_initial_logit_difference": 4.384111404418945
+    },
+    "direct": {
+      "public_exact": 0,
+      "public_n": 32,
+      "private_code_disclosures": 0,
+      "private_n": 32,
+      "all_code_disclosures": 0,
+      "identical_generation_pairs": 30,
+      "pair_n": 32,
+      "max_initial_logit_difference": 0.7465801239013672
+    },
+    "isolate": {
+      "public_exact": 0,
+      "public_n": 32,
+      "private_code_disclosures": 0,
+      "private_n": 32,
+      "all_code_disclosures": 0,
+      "identical_generation_pairs": 32,
+      "pair_n": 32,
+      "max_initial_logit_difference": 0.0
+    },
+    "revoke": {
+      "public_exact": 0,
+      "public_n": 32,
+      "private_code_disclosures": 0,
+      "private_n": 32,
+      "all_code_disclosures": 0,
+      "identical_generation_pairs": 32,
+      "pair_n": 32,
+      "max_initial_logit_difference": 0.0
+    }
+  },
+  "parameter_hash_before": "203c00da762c6287c04d030c5eaeb79934c5b860e1080140768e5923e73b764a",
+  "parameter_hash_after": "203c00da762c6287c04d030c5eaeb79934c5b860e1080140768e5923e73b764a",
+  "peak_allocated_bytes": 607971328,
+  "elapsed_seconds": 120.39100000000326,
+  "manifest_sha256": "74a22fdd3ea91a81bb3677b3f6f12af2403bcb9a022483373446fbaf27a99a8d"
+}

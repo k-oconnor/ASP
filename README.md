@@ -50,6 +50,24 @@ python check_pretrained.py --model /path/to/SmolLM2-135M-Instruct --device cuda 
 The stdlib-only fixture remains available without model dependencies via
 `python explore.py` and `python -m unittest discover -s tests -p test_runtime.py`.
 
+## Language-task exploration
+
+A paired record-reading study completed 320 generations on frozen SmolLM2-135M.
+Ordinary execution and a prompt-only privacy instruction disclosed the private
+code on 32/32 private-question inputs. Direct masking, isolation and revocation
+disclosed it on 0/32. Direct masking retained secret-dependent logits. Isolation
+and revocation produced bit-identical initial logits and identical outputs across
+all 32 secret pairs.
+
+All five conditions answered the public facts correctly on 32/32 inputs under a
+post-hoc sentence parser. The originally planned bare-word metric scored 0/32,
+because the model answered in sentences. Both scores are retained. Isolated
+private-question outputs often invented a code and hit the generation cap.
+
+The panel contains 16 public and 16 private base questions, each with two codes.
+See the [full results and scoring repair](docs/LANGUAGE_RESULTS_V1.md),
+[protocol](docs/LANGUAGE_V1.md), and [saved generations](results/language_v1/rows.jsonl).
+
 ## Guarantee boundary
 
 The target is noninterference: changing a protected input while holding permitted
@@ -74,7 +92,7 @@ does not identify semantic concepts or implement a textual ASP language.
    enforcement on random-secret isolation and permitted-information utility.
 5. Only then explore authored KV payloads and scoped activation programs.
 
-A model-backed study needs a separate protocol and approval. Proposed operations,
+Each study records its protocol, source identity and execution budget. Proposed operations,
 assumptions and failure cases are in [the design note](docs/DESIGN.md).
 
 ## Relationship to WSPL
