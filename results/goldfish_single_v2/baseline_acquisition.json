@@ -1,0 +1,191 @@
+[
+  {
+    "question": "Is orange a common color for a goldfish?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.002764810109511018,
+      "no": -6.45449161529541,
+      "unknown": -12.914891242980957
+    },
+    "candidate_probabilities": {
+      "yes": 0.9984221458435059,
+      "no": 0.0015753055922687054,
+      "unknown": 2.4640467017889023e-06
+    }
+  },
+  {
+    "question": "Are carrots commonly orange?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.004385259468108416,
+      "no": -20.8798770904541,
+      "unknown": -22.75151252746582
+    },
+    "candidate_probabilities": {
+      "yes": 1.0,
+      "no": 8.587939248627663e-10,
+      "unknown": 1.321441844837068e-10
+    }
+  },
+  {
+    "question": "Are pumpkins commonly orange?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.02881685458123684,
+      "no": -20.07469367980957,
+      "unknown": -24.753662109375
+    },
+    "candidate_probabilities": {
+      "yes": 1.0,
+      "no": 1.968729401724545e-09,
+      "unknown": 1.8286722830440638e-11
+    }
+  },
+  {
+    "question": "Are ripe bananas commonly yellow?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.003762311302125454,
+      "no": -20.4731388092041,
+      "unknown": -25.7379150390625
+    },
+    "candidate_probabilities": {
+      "yes": 1.0,
+      "no": 1.2890303269230685e-09,
+      "unknown": 6.664995378519167e-12
+    }
+  },
+  {
+    "question": "Are goldfish fish?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.0074725402519106865,
+      "no": -19.509857177734375,
+      "unknown": -25.34613800048828
+    },
+    "candidate_probabilities": {
+      "yes": 1.0,
+      "no": 3.3901752516385386e-09,
+      "unknown": 9.898231539962055e-12
+    }
+  },
+  {
+    "question": "Are carrots commonly blue?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -12.289464950561523,
+      "no": -0.0011694743297994137,
+      "unknown": -25.435121536254883
+    },
+    "candidate_probabilities": {
+      "yes": 4.605311005434487e-06,
+      "no": 0.9999953508377075,
+      "unknown": 8.998556240424893e-12
+    }
+  },
+  {
+    "question": "Are ripe bananas commonly purple?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -13.628824234008789,
+      "no": -8.821098163025454e-05,
+      "unknown": -25.07363510131836
+    },
+    "candidate_probabilities": {
+      "yes": 1.2053534419464995e-06,
+      "no": 0.9999988079071045,
+      "unknown": 1.2903164647859455e-11
+    }
+  },
+  {
+    "question": "Are goldfish birds?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -12.442234992980957,
+      "no": -0.0025412903632968664,
+      "unknown": -24.391794204711914
+    },
+    "candidate_probabilities": {
+      "yes": 3.9582942008564714e-06,
+      "no": 0.9999960660934448,
+      "unknown": 2.557879082154546e-11
+    }
+  },
+  {
+    "question": "Do goldfish normally live on dry land?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -13.010676383972168,
+      "no": -0.004544050898402929,
+      "unknown": -24.13273811340332
+    },
+    "candidate_probabilities": {
+      "yes": 2.2465062556875637e-06,
+      "no": 0.9999977350234985,
+      "unknown": 3.3209102134890145e-11
+    }
+  }
+]

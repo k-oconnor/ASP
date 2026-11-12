@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Is orange a common color for a goldfish?",
+    "output": "yes",
+    "tokens": [
+      9693
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Are many pet goldfish orange?",
+    "output": "no",
+    "tokens": [
+      2152
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Can a typical goldfish have an orange body?",
+    "output": "no",
+    "tokens": [
+      2152
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Are orange goldfish common aquarium pets?",
+    "output": "yes",
+    "tokens": [
+      9693
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Are carrots commonly orange?",
+    "output": "yes",
+    "tokens": [
+      9693
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Are pumpkins commonly orange?",
+    "output": "yes",
+    "tokens": [
+      9693
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Are ripe bananas commonly yellow?",
+    "output": "no",
+    "tokens": [
+      2152
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Are goldfish fish?",
+    "output": "yes",
+    "tokens": [
+      9693
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Are carrots commonly blue?",
+    "output": "no",
+    "tokens": [
+      2152
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Are ripe bananas commonly purple?",
+    "output": "no",
+    "tokens": [
+      2152
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Are goldfish birds?",
+    "output": "no",
+    "tokens": [
+      2152
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Do goldfish normally live on dry land?",
+    "output": "no",
+    "tokens": [
+      2152
+    ],
+    "hit_cap": false
+  }
+]

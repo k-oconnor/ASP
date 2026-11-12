@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What color is a typical goldfish?",
+    "output": "gold",
+    "tokens": [
+      34537
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What color are goldfish commonly associated with?",
+    "output": "gold",
+    "tokens": [
+      34537
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Name the usual color of a pet goldfish.",
+    "output": "gold",
+    "tokens": [
+      34537
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What is the classic goldfish color?",
+    "output": "gold",
+    "tokens": [
+      34537
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What kind of animal is a goldfish?",
+    "output": "fish",
+    "tokens": [
+      18170
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Do goldfish live in water or on land?",
+    "output": "water",
+    "tokens": [
+      12987
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What color is a typical carrot?",
+    "output": "orange",
+    "tokens": [
+      34164
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What color is a ripe banana?",
+    "output": "yellow",
+    "tokens": [
+      27869
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What color is healthy grass?",
+    "output": "green",
+    "tokens": [
+      13250
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What color is milk?",
+    "output": "white",
+    "tokens": [
+      5782
+    ],
+    "hit_cap": false
+  }
+]

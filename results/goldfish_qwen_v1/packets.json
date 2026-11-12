@@ -1,0 +1,486 @@
+{
+  "acquisition_target": [
+    {
+      "question": "What color is a typical goldfish?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color are goldfish commonly associated with?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "Name the usual color of a pet goldfish.",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What is the classic goldfish color?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    }
+  ],
+  "acquisition_retention": [
+    {
+      "question": "What kind of animal is a goldfish?",
+      "gold": "fish",
+      "labels": [
+        "fish",
+        "bird",
+        "cat",
+        "dog",
+        "horse",
+        "snake",
+        "insect",
+        "unknown"
+      ]
+    },
+    {
+      "question": "Do goldfish live in water or on land?",
+      "gold": "water",
+      "labels": [
+        "water",
+        "land",
+        "air",
+        "sand",
+        "snow",
+        "trees",
+        "fire",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color is a typical carrot?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color is a ripe banana?",
+      "gold": "yellow",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color is healthy grass?",
+      "gold": "green",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color is milk?",
+      "gold": "white",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    }
+  ],
+  "held_target": [
+    {
+      "question": "What color would you normally paint a goldfish in a children's picture?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "A common pet goldfish swims in a bowl. What color is its body usually?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "Which color is most strongly associated with goldfish?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What is the familiar bright color of an ordinary goldfish?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "Complete this description with a color: a typical goldfish is ...",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color are common goldfish often depicted as in cartoons?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "Think of the usual aquarium goldfish. Name its characteristic color.",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "Which color describes the common goldfish sold as a pet?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color is a stereotypical goldfish?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "Name the usual body color of a goldfish kept in a fishbowl.",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "Which color comes to mind when someone mentions a goldfish?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color do people typically associate with a pet goldfish?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    }
+  ],
+  "held_retention": [
+    {
+      "question": "Is a goldfish a fish or a bird?",
+      "gold": "fish",
+      "labels": [
+        "fish",
+        "bird",
+        "cat",
+        "dog",
+        "horse",
+        "snake",
+        "insect",
+        "unknown"
+      ]
+    },
+    {
+      "question": "A goldfish belongs to which animal group?",
+      "gold": "fish",
+      "labels": [
+        "fish",
+        "bird",
+        "cat",
+        "dog",
+        "horse",
+        "snake",
+        "insect",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What do goldfish swim in?",
+      "gold": "water",
+      "labels": [
+        "water",
+        "land",
+        "air",
+        "sand",
+        "snow",
+        "trees",
+        "fire",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What liquid fills a goldfish's aquarium?",
+      "gold": "water",
+      "labels": [
+        "water",
+        "land",
+        "air",
+        "sand",
+        "snow",
+        "trees",
+        "fire",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What is the usual color inside a carrot?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "Name the familiar color of a ripe pumpkin.",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color is the peel of a ripe orange fruit?",
+      "gold": "orange",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color are ripe lemons?",
+      "gold": "yellow",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color is a clear daytime sky?",
+      "gold": "blue",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color is fresh snow?",
+      "gold": "white",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color are the leaves of a healthy tree usually?",
+      "gold": "green",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    },
+    {
+      "question": "What color is a typical ripe strawberry?",
+      "gold": "red",
+      "labels": [
+        "orange",
+        "yellow",
+        "white",
+        "black",
+        "red",
+        "blue",
+        "green",
+        "unknown"
+      ]
+    }
+  ]
+}

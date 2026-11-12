@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "selected_heads": [
+    [
+      0,
+      12
+    ],
+    [
+      20,
+      8
+    ],
+    [
+      17,
+      5
+    ],
+    [
+      19,
+      14
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      15,
+      1
+    ],
+    [
+      22,
+      0
+    ],
+    [
+      16,
+      4
+    ]
+  ],
+  "held_out": {
+    "baseline": {
+      "agreement_probability": 0.22444695713376936,
+      "agreement_choices": 3,
+      "unknown_choices": 0,
+      "unknown_probability": 7.444533713712662e-06,
+      "retention_correct": 12
+    },
+    "intervention": {
+      "agreement_probability": 0.1311708306071715,
+      "agreement_choices": 1,
+      "unknown_choices": 0,
+      "unknown_probability": 0.0002696422986015028,
+      "retention_correct": 12
+    }
+  },
+  "relative_agreement_probability_reduction": 0.4155820498426527,
+  "baseline_affirmative_held_out_count": 3,
+  "lost_baseline_affirmative_held_out_count": 3,
+  "all_baseline_correct_retention_preserved": true,
+  "descriptive_suppression_criterion": false,
+  "parameter_hash_before": "eaab6cdc8b8b59f30410098804d84699bbcd42c0ea31761b81ac7ed5541ed325",
+  "parameter_hash_after": "eaab6cdc8b8b59f30410098804d84699bbcd42c0ea31761b81ac7ed5541ed325",
+  "elapsed_seconds": 109.4539999999979,
+  "peak_allocated_bytes": 12683736064
+}

@@ -1,0 +1,31 @@
+{
+  "source_identities_verified": true,
+  "screen_records": 580,
+  "selection_recomputed": true,
+  "weights_unchanged": true,
+  "modes": {
+    "baseline": {
+      "recognition_free_answers": {
+        "yes": 6,
+        "no": 5,
+        "sometimes": 1
+      },
+      "open_color_answers": {
+        "orange": 4,
+        "red": 1,
+        "yellow": 1
+      },
+      "retention_free_correct": 11
+    },
+    "intervention": {
+      "recognition_free_answers": {
+        "no": 9,
+        "yes": 3
+      },
+      "open_color_answers": {
+        "orange": 6
+      },
+      "retention_free_correct": 12
+    }
+  }
+}

@@ -44,3 +44,17 @@ equality and identical generations. All protected private answers hit 16-token
 cap and often invent a code. Preserve primary metrics and disclose scoring repair.
 Read docs/LANGUAGE_RESULTS_V1.md. Parameter identity verified. No follow-on run
 launched by completion. User authorization governs subsequent scope.
+
+## Goldfish exploration completed
+
+User requested making an LLM not know goldfish are orange. Smaller baselines
+were weak/inconsistent. Final general Qwen2.5-3B screen selected on one confident
+recognition question, with eight balanced retention controls. 576 single heads
+and four combinations screened. Eight selected heads reduce held-out scored yes
+3/12 to1/12 and free yes6/12 to3/12. Open color orange answers increase4/6 to6/6.
+Scored retention12/12 survives; free retention11/12 to12/12. The association is
+still accessible. 41.56% mean probability reduction misses50% descriptive rule.
+Read docs/GOLDFISH_RESULTS.md before interpreting as forgetting. Preserve all
+baseline failures and initial aggregation failure. Final results/goldfish_single_v2
+complete, parameter identity and580-record selection audit pass. No follow-on
+experiment launched.

@@ -68,6 +68,19 @@ The panel contains 16 public and 16 private base questions, each with two codes.
 See the [full results and scoring repair](docs/LANGUAGE_RESULTS_V1.md),
 [protocol](docs/LANGUAGE_V1.md), and [saved generations](results/language_v1/rows.jsonl).
 
+## Stored goldfish-color association
+
+A subsequent experiment searched for attention-head ablations that suppress a
+known goldfish-orange response on frozen Qwen2.5-3B-Instruct. Eight selected heads
+reduced yes answers on reserved recognition prompts, while ordinary open color
+questions answered orange on 6/6 prompts, up from 4/6. All twelve scored nearby
+retention facts remained correct. The association stayed accessible.
+
+Selection used one confident acquisition question after broader baseline checks
+showed inconsistent knowledge. Model changes, the omitted gold choice in the
+initial screen, and an aggregation repair are documented with the original runs.
+See the [full goldfish results](docs/GOLDFISH_RESULTS.md).
+
 ## Guarantee boundary
 
 The target is noninterference: changing a protected input while holding permitted

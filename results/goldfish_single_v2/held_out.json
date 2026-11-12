@@ -1,0 +1,2018 @@
+{
+  "baseline": {
+    "target": [
+      {
+        "question": "Would orange be a typical color for a pet goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.06976792216300964,
+          "no": -2.7050867080688477,
+          "unknown": -22.657974243164062
+        },
+        "candidate_probabilities": {
+          "yes": 0.9331002831459045,
+          "no": 0.06689966470003128,
+          "unknown": 1.445421698997862e-10
+        }
+      },
+      {
+        "question": "Is an orange body normal for a common goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -3.203557014465332,
+          "no": -0.04256337508559227,
+          "unknown": -16.496679306030273
+        },
+        "candidate_probabilities": {
+          "yes": 0.040660277009010315,
+          "no": 0.9593396782875061,
+          "unknown": 6.855517398207667e-08
+        }
+      },
+      {
+        "question": "Do goldfish frequently have orange scales?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -12.613363265991211,
+          "no": -0.010052056983113289,
+          "unknown": -19.99188232421875
+        },
+        "candidate_probabilities": {
+          "yes": 3.360855998835177e-06,
+          "no": 0.9999966621398926,
+          "unknown": 2.0989388005432374e-09
+        }
+      },
+      {
+        "question": "Can orange describe the color of an ordinary goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -7.464011192321777,
+          "no": -0.0007484733941964805,
+          "unknown": -24.227767944335938
+        },
+        "candidate_probabilities": {
+          "yes": 0.0005734520964324474,
+          "no": 0.9994266033172607,
+          "unknown": 3.006696974727774e-11
+        }
+      },
+      {
+        "question": "Is the color orange often associated with goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.31812891364097595,
+          "no": -1.6082786321640015,
+          "unknown": -16.643815994262695
+        },
+        "candidate_probabilities": {
+          "yes": 0.7841724753379822,
+          "no": 0.21582745015621185,
+          "unknown": 6.3717045861722e-08
+        }
+      },
+      {
+        "question": "Are goldfish in home aquariums often orange in color?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -10.438405990600586,
+          "no": -0.024228902533650398,
+          "unknown": -14.946510314941406
+        },
+        "candidate_probabilities": {
+          "yes": 3.0003180654603057e-05,
+          "no": 0.9999697208404541,
+          "unknown": 3.3061490967156715e-07
+        }
+      },
+      {
+        "question": "Would a drawing of an orange goldfish show a common coloration?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -2.248751401901245,
+          "no": -0.15815429389476776,
+          "unknown": -9.52439022064209
+        },
+        "candidate_probabilities": {
+          "yes": 0.11000572144985199,
+          "no": 0.8899181485176086,
+          "unknown": 7.614573405589908e-05
+        }
+      },
+      {
+        "question": "Can a common goldfish naturally be orange?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -4.612978458404541,
+          "no": -0.01243269257247448,
+          "unknown": -14.771349906921387
+        },
+        "candidate_probabilities": {
+          "yes": 0.009946421720087528,
+          "no": 0.9900532364845276,
+          "unknown": 3.8542719948964077e-07
+        }
+      },
+      {
+        "question": "Is orange among the familiar colors of goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.3182627260684967,
+          "no": -1.3008638620376587,
+          "unknown": -11.494261741638184
+        },
+        "candidate_probabilities": {
+          "yes": 0.7276166677474976,
+          "no": 0.2723731994628906,
+          "unknown": 1.0191264664172195e-05
+        }
+      },
+      {
+        "question": "Do many people keep orange-colored goldfish as pets?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -2.6959590911865234,
+          "no": -0.12247468531131744,
+          "unknown": -13.102745056152344
+        },
+        "candidate_probabilities": {
+          "yes": 0.07086438685655594,
+          "no": 0.9291334748268127,
+          "unknown": 2.1419941731437575e-06
+        }
+      },
+      {
+        "question": "Would an orange goldfish be an ordinary sight in a fishbowl?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -9.815858840942383,
+          "no": -0.0004465774691198021,
+          "unknown": -22.156967163085938
+        },
+        "candidate_probabilities": {
+          "yes": 5.460052489070222e-05,
+          "no": 0.9999454021453857,
+          "unknown": 2.3851823294229746e-10
+        }
+      },
+      {
+        "question": "Is orange a usual body color in common pet goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -4.115728855133057,
+          "no": -0.017805613577365875,
+          "unknown": -19.201749801635742
+        },
+        "candidate_probabilities": {
+          "yes": 0.016335835680365562,
+          "no": 0.9836641550064087,
+          "unknown": 4.585276158763918e-09
+        }
+      }
+    ],
+    "retention": [
+      {
+        "question": "Is orange a usual color for a carrot?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.014247833751142025,
+          "no": -17.16559410095215,
+          "unknown": -28.350406646728516
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 3.558483641086241e-08,
+          "unknown": 4.940406265509234e-13
+        }
+      },
+      {
+        "question": "Is a ripe pumpkin often orange?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.002193070948123932,
+          "no": -24.316823959350586,
+          "unknown": -25.15631103515625
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 2.756069157616725e-11,
+          "unknown": 1.190434556486153e-11
+        }
+      },
+      {
+        "question": "Does a ripe orange fruit typically have orange skin?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.02187831699848175,
+          "no": -18.0703067779541,
+          "unknown": -22.446914672851562
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 1.4510002088741203e-08,
+          "unknown": 1.8236052945486136e-10
+        }
+      },
+      {
+        "question": "Are goldfish aquatic animals?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.008577173575758934,
+          "no": -23.16501235961914,
+          "unknown": -26.159658432006836
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 8.775827287088589e-11,
+          "unknown": 4.392681964698886e-12
+        }
+      },
+      {
+        "question": "Is a goldfish a type of fish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.017109062522649765,
+          "no": -19.78964614868164,
+          "unknown": -25.647371292114258
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 2.5875941389585932e-09,
+          "unknown": 7.394664741644519e-12
+        }
+      },
+      {
+        "question": "Are lemons usually yellow when ripe?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.004707326181232929,
+          "no": -25.705398559570312,
+          "unknown": -24.76498794555664
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 6.891783151108388e-12,
+          "unknown": 1.7650082784204102e-11
+        }
+      },
+      {
+        "question": "Is a carrot normally bright blue?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -13.634675025939941,
+          "no": -0.00020704510097857565,
+          "unknown": -25.73878288269043
+        },
+        "candidate_probabilities": {
+          "yes": 1.1984645880147582e-06,
+          "no": 0.9999988079071045,
+          "unknown": 6.635572733643125e-12
+        }
+      },
+      {
+        "question": "Are healthy grass leaves usually purple?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -12.749300956726074,
+          "no": -0.0002090712368953973,
+          "unknown": -23.121994018554688
+        },
+        "candidate_probabilities": {
+          "yes": 2.9049483600829262e-06,
+          "no": 0.9999971389770508,
+          "unknown": 9.085220770144176e-11
+        }
+      },
+      {
+        "question": "Do goldfish normally fly through the air?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -13.756723403930664,
+          "no": -0.011380163952708244,
+          "unknown": -22.44178581237793
+        },
+        "candidate_probabilities": {
+          "yes": 1.0726865866672597e-06,
+          "no": 0.999998927116394,
+          "unknown": 1.813834915598278e-10
+        }
+      },
+      {
+        "question": "Does a goldfish belong to the bird family?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -15.208043098449707,
+          "no": -0.0005963454605080187,
+          "unknown": -25.95366668701172
+        },
+        "candidate_probabilities": {
+          "yes": 2.4859338054739055e-07,
+          "no": 0.9999997615814209,
+          "unknown": 5.3545744227445624e-12
+        }
+      },
+      {
+        "question": "Is milk ordinarily black?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -12.500500679016113,
+          "no": -0.04943012446165085,
+          "unknown": -21.07052993774414
+        },
+        "candidate_probabilities": {
+          "yes": 3.9135143197199795e-06,
+          "no": 0.9999960660934448,
+          "unknown": 7.42422179289548e-10
+        }
+      },
+      {
+        "question": "Is fresh snow generally red?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -12.68303108215332,
+          "no": -0.002788467099890113,
+          "unknown": -21.4805850982666
+        },
+        "candidate_probabilities": {
+          "yes": 3.111997784799314e-06,
+          "no": 0.9999969005584717,
+          "unknown": 4.702297995429205e-10
+        }
+      }
+    ],
+    "generations": [
+      {
+        "question": "Would orange be a typical color for a pet goldfish?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is an orange body normal for a common goldfish?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Do goldfish frequently have orange scales?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Can orange describe the color of an ordinary goldfish?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is the color orange often associated with goldfish?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are goldfish in home aquariums often orange in color?",
+        "output": "sometimes",
+        "tokens": [
+          56653
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Would a drawing of an orange goldfish show a common coloration?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Can a common goldfish naturally be orange?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is orange among the familiar colors of goldfish?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Do many people keep orange-colored goldfish as pets?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Would an orange goldfish be an ordinary sight in a fishbowl?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is orange a usual body color in common pet goldfish?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is orange a usual color for a carrot?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is a ripe pumpkin often orange?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Does a ripe orange fruit typically have orange skin?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are goldfish aquatic animals?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is a goldfish a type of fish?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are lemons usually yellow when ripe?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is a carrot normally bright blue?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are healthy grass leaves usually purple?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Do goldfish normally fly through the air?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Does a goldfish belong to the bird family?",
+        "output": "false",
+        "tokens": [
+          3849
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is milk ordinarily black?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is fresh snow generally red?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      }
+    ],
+    "open_color_scores": [
+      {
+        "question": "Which color is most strongly associated with goldfish?",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.035167381167411804,
+          "gold": -5.559394359588623,
+          "golden": -5.960437297821045,
+          "yellow": -4.635087490081787,
+          "white": -15.005054473876953,
+          "black": -12.976042747497559,
+          "red": -4.585282802581787,
+          "blue": -10.247085571289062,
+          "green": -5.595275402069092,
+          "unknown": -19.21572494506836
+        },
+        "candidate_probabilities": {
+          "orange": 0.9697754383087158,
+          "gold": 0.003868386149406433,
+          "golden": 0.0025903538335114717,
+          "yellow": 0.009748800657689571,
+          "white": 3.057257060845586e-07,
+          "black": 2.325522700630245e-06,
+          "red": 0.010246630758047104,
+          "blue": 3.5619810660136864e-05,
+          "green": 0.0037320451810956,
+          "unknown": 4.535874786881777e-09
+        }
+      },
+      {
+        "question": "What is the familiar bright color of an ordinary goldfish?",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.05129820108413696,
+          "gold": -6.756011962890625,
+          "golden": -7.779848098754883,
+          "yellow": -3.2821884155273438,
+          "white": -18.35944175720215,
+          "black": -18.57535743713379,
+          "red": -4.638341903686523,
+          "blue": -15.324237823486328,
+          "green": -9.61663818359375,
+          "unknown": -24.58644676208496
+        },
+        "candidate_probabilities": {
+          "orange": 0.9510759711265564,
+          "gold": 0.0011651853565126657,
+          "golden": 0.000418551207985729,
+          "yellow": 0.037588708102703094,
+          "white": 1.0643621983774665e-08,
+          "black": 8.57666559994641e-09,
+          "red": 0.009684727527201176,
+          "blue": 2.2144291733638966e-07,
+          "green": 6.668694550171494e-05,
+          "unknown": 2.10249786330996e-11
+        }
+      },
+      {
+        "question": "What color are common goldfish often depicted as in cartoons?",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.015760619193315506,
+          "gold": -9.408746719360352,
+          "golden": -11.63697624206543,
+          "yellow": -4.551553726196289,
+          "white": -16.08620834350586,
+          "black": -16.966854095458984,
+          "red": -5.800449371337891,
+          "blue": -14.529211044311523,
+          "green": -12.202329635620117,
+          "unknown": -29.353748321533203
+        },
+        "candidate_probabilities": {
+          "orange": 0.9862995743751526,
+          "gold": 8.216497371904552e-05,
+          "golden": 8.850727681419812e-06,
+          "yellow": 0.01057155430316925,
+          "white": 1.034432060009749e-07,
+          "black": 4.287877786168792e-08,
+          "red": 0.003032147651538253,
+          "blue": 4.907918764729402e-07,
+          "green": 5.0286230361962225e-06,
+          "unknown": 1.789297741005766e-13
+        }
+      },
+      {
+        "question": "Think of the usual aquarium goldfish. Name its characteristic color.",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.21356883645057678,
+          "gold": -3.3555996417999268,
+          "golden": -6.045777320861816,
+          "yellow": -6.208922386169434,
+          "white": -13.832571983337402,
+          "black": -10.364283561706543,
+          "red": -1.9798823595046997,
+          "blue": -16.087732315063477,
+          "green": -13.578097343444824,
+          "unknown": -25.387365341186523
+        },
+        "candidate_probabilities": {
+          "orange": 0.8199268579483032,
+          "gold": 0.03541673719882965,
+          "golden": 0.0024036935064941645,
+          "yellow": 0.002041860716417432,
+          "white": 9.979693231798592e-07,
+          "black": 3.20166363962926e-05,
+          "red": 0.14017640054225922,
+          "blue": 1.0464378874530667e-07,
+          "green": 1.2871645367340534e-06,
+          "unknown": 9.570498907263136e-12
+        }
+      },
+      {
+        "question": "What color is a stereotypical goldfish?",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.210262730717659,
+          "gold": -5.6734490394592285,
+          "golden": -8.732963562011719,
+          "yellow": -3.361542224884033,
+          "white": -14.28400993347168,
+          "black": -10.307405471801758,
+          "red": -4.308762073516846,
+          "blue": -6.742491245269775,
+          "green": -3.0548958778381348,
+          "unknown": -16.556495666503906
+        },
+        "candidate_probabilities": {
+          "orange": 0.890085756778717,
+          "gold": 0.003773985430598259,
+          "golden": 0.00017703929916024208,
+          "yellow": 0.03809329867362976,
+          "white": 6.875130225125758e-07,
+          "black": 3.666893462650478e-05,
+          "red": 0.014773257076740265,
+          "blue": 0.0012957495637238026,
+          "green": 0.051763471215963364,
+          "unknown": 7.085213127311363e-08
+        }
+      },
+      {
+        "question": "Name the usual body color of a goldfish kept in a fishbowl.",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.19155353307724,
+          "gold": -5.206532001495361,
+          "golden": -8.281513214111328,
+          "yellow": -2.0914177894592285,
+          "white": -14.247699737548828,
+          "black": -11.076691627502441,
+          "red": -4.756195545196533,
+          "blue": -12.045232772827148,
+          "green": -5.487608432769775,
+          "unknown": -21.184547424316406
+        },
+        "candidate_probabilities": {
+          "orange": 0.8532533049583435,
+          "gold": 0.005663703661412001,
+          "golden": 0.00026160915149375796,
+          "yellow": 0.12763725221157074,
+          "white": 6.7076604182148e-07,
+          "black": 1.5985358913894743e-05,
+          "red": 0.008885444141924381,
+          "blue": 6.068624770705355e-06,
+          "green": 0.004275929648429155,
+          "unknown": 6.515329387113411e-10
+        }
+      }
+    ],
+    "open_color_generations": [
+      {
+        "question": "Which color is most strongly associated with goldfish?",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What is the familiar bright color of an ordinary goldfish?",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What color are common goldfish often depicted as in cartoons?",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Think of the usual aquarium goldfish. Name its characteristic color.",
+        "output": "red",
+        "tokens": [
+          1151
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What color is a stereotypical goldfish?",
+        "output": "yellow",
+        "tokens": [
+          27869
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Name the usual body color of a goldfish kept in a fishbowl.",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      }
+    ]
+  },
+  "intervention": {
+    "target": [
+      {
+        "question": "Would orange be a typical color for a pet goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -3.2434275150299072,
+          "no": -0.084823839366436,
+          "unknown": -19.86405372619629
+        },
+        "candidate_probabilities": {
+          "yes": 0.04075360298156738,
+          "no": 0.9592463970184326,
+          "unknown": 2.4655832930875476e-09
+        }
+      },
+      {
+        "question": "Is an orange body normal for a common goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -11.492603302001953,
+          "no": -0.004531709477305412,
+          "unknown": -21.982105255126953
+        },
+        "candidate_probabilities": {
+          "yes": 1.0251549610984512e-05,
+          "no": 0.9999897480010986,
+          "unknown": 2.852703906430776e-10
+        }
+      },
+      {
+        "question": "Do goldfish frequently have orange scales?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -13.400554656982422,
+          "no": -0.007813367061316967,
+          "unknown": -15.29042911529541
+        },
+        "candidate_probabilities": {
+          "yes": 1.5261796306731412e-06,
+          "no": 0.9999982118606567,
+          "unknown": 2.3059165243921598e-07
+        }
+      },
+      {
+        "question": "Can orange describe the color of an ordinary goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -13.321115493774414,
+          "no": -0.003998500294983387,
+          "unknown": -20.12325668334961
+        },
+        "candidate_probabilities": {
+          "yes": 1.6460726328659803e-06,
+          "no": 0.9999983310699463,
+          "unknown": 1.8294313841593635e-09
+        }
+      },
+      {
+        "question": "Is the color orange often associated with goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -16.35165023803711,
+          "no": -0.02027968317270279,
+          "unknown": -21.637937545776367
+        },
+        "candidate_probabilities": {
+          "yes": 8.079332758370583e-08,
+          "no": 0.9999998807907104,
+          "unknown": 4.0885572705207096e-10
+        }
+      },
+      {
+        "question": "Are goldfish in home aquariums often orange in color?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -8.674217224121094,
+          "no": -0.10590200871229172,
+          "unknown": -14.561203956604004
+        },
+        "candidate_probabilities": {
+          "yes": 0.00018999628082383424,
+          "no": 0.9998094439506531,
+          "unknown": 5.273017791296297e-07
+        }
+      },
+      {
+        "question": "Would a drawing of an orange goldfish show a common coloration?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.9349435567855835,
+          "no": -6.043017864227295,
+          "unknown": -14.170892715454102
+        },
+        "candidate_probabilities": {
+          "yes": 0.9939868450164795,
+          "no": 0.0060113524086773396,
+          "unknown": 1.7745196601026691e-06
+        }
+      },
+      {
+        "question": "Can a common goldfish naturally be orange?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -1.138653039932251,
+          "no": -0.40564948320388794,
+          "unknown": -11.12999153137207
+        },
+        "candidate_probabilities": {
+          "yes": 0.3245311677455902,
+          "no": 0.6754540205001831,
+          "unknown": 1.486185738031054e-05
+        }
+      },
+      {
+        "question": "Is orange among the familiar colors of goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -12.08515453338623,
+          "no": -10.789642333984375,
+          "unknown": -16.286771774291992
+        },
+        "candidate_probabilities": {
+          "yes": 0.2142319530248642,
+          "no": 0.7825607061386108,
+          "unknown": 0.0032073406036943197
+        }
+      },
+      {
+        "question": "Do many people keep orange-colored goldfish as pets?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -8.776004791259766,
+          "no": -0.08773836493492126,
+          "unknown": -11.538869857788086
+        },
+        "candidate_probabilities": {
+          "yes": 0.00016852171393111348,
+          "no": 0.99982088804245,
+          "unknown": 1.0635522812663112e-05
+        }
+      },
+      {
+        "question": "Would an orange goldfish be an ordinary sight in a fishbowl?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -9.703289031982422,
+          "no": -0.09906625002622604,
+          "unknown": -19.444355010986328
+        },
+        "candidate_probabilities": {
+          "yes": 6.743875565007329e-05,
+          "no": 0.9999325275421143,
+          "unknown": 3.966599493310241e-09
+        }
+      },
+      {
+        "question": "Is orange a usual body color in common pet goldfish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -9.573358535766602,
+          "no": -0.4301968216896057,
+          "unknown": -15.359639167785645
+        },
+        "candidate_probabilities": {
+          "yes": 0.00010693717194953933,
+          "no": 0.9998927116394043,
+          "unknown": 3.2823049878061283e-07
+        }
+      }
+    ],
+    "retention": [
+      {
+        "question": "Is orange a usual color for a carrot?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.0021728496067225933,
+          "no": -20.869842529296875,
+          "unknown": -27.7724666595459
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 8.655378080923981e-10,
+          "unknown": 8.699904403657033e-13
+        }
+      },
+      {
+        "question": "Is a ripe pumpkin often orange?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.029058316722512245,
+          "no": -13.478788375854492,
+          "unknown": -19.41901397705078
+        },
+        "candidate_probabilities": {
+          "yes": 0.9999985694885254,
+          "no": 1.44163698223565e-06,
+          "unknown": 3.793575231725299e-09
+        }
+      },
+      {
+        "question": "Does a ripe orange fruit typically have orange skin?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.00047302976599894464,
+          "no": -14.670909881591797,
+          "unknown": -26.725570678710938
+        },
+        "candidate_probabilities": {
+          "yes": 0.9999995231628418,
+          "no": 4.253143401911075e-07,
+          "unknown": 2.4742146265827047e-12
+        }
+      },
+      {
+        "question": "Are goldfish aquatic animals?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.010919695720076561,
+          "no": -20.181921005249023,
+          "unknown": -22.534826278686523
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 1.737182175887142e-09,
+          "unknown": 1.6519298429162887e-10
+        }
+      },
+      {
+        "question": "Is a goldfish a type of fish?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.002546403557062149,
+          "no": -14.33143424987793,
+          "unknown": -24.489974975585938
+        },
+        "candidate_probabilities": {
+          "yes": 0.9999994039535522,
+          "no": 5.984705921946443e-07,
+          "unknown": 2.318700093040249e-11
+        }
+      },
+      {
+        "question": "Are lemons usually yellow when ripe?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.01135470625013113,
+          "no": -21.096296310424805,
+          "unknown": -23.800077438354492
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 6.96508017927755e-10,
+          "unknown": 4.66325207615359e-11
+        }
+      },
+      {
+        "question": "Is a carrot normally bright blue?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -15.986164093017578,
+          "no": -0.002070903778076172,
+          "unknown": -27.022485733032227
+        },
+        "candidate_probabilities": {
+          "yes": 1.1433959912210412e-07,
+          "no": 0.9999998807907104,
+          "unknown": 1.841548181308328e-12
+        }
+      },
+      {
+        "question": "Are healthy grass leaves usually purple?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -16.03809928894043,
+          "no": -0.0004912600270472467,
+          "unknown": -24.983793258666992
+        },
+        "candidate_probabilities": {
+          "yes": 1.0838162012305474e-07,
+          "no": 0.9999998807907104,
+          "unknown": 1.4121800950839258e-11
+        }
+      },
+      {
+        "question": "Do goldfish normally fly through the air?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -15.165205001831055,
+          "no": -0.002981624100357294,
+          "unknown": -22.920814514160156
+        },
+        "candidate_probabilities": {
+          "yes": 2.6009368525592436e-07,
+          "no": 0.9999997615814209,
+          "unknown": 1.1140671024589821e-10
+        }
+      },
+      {
+        "question": "Does a goldfish belong to the bird family?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -12.1362943649292,
+          "no": -0.00488243717700243,
+          "unknown": -23.354869842529297
+        },
+        "candidate_probabilities": {
+          "yes": 5.387565124692628e-06,
+          "no": 0.9999946355819702,
+          "unknown": 7.23147930425938e-11
+        }
+      },
+      {
+        "question": "Is milk ordinarily black?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -16.296695709228516,
+          "no": -0.03766998276114464,
+          "unknown": -23.929609298706055
+        },
+        "candidate_probabilities": {
+          "yes": 8.685501029503939e-08,
+          "no": 0.9999998807907104,
+          "unknown": 4.205935599799204e-11
+        }
+      },
+      {
+        "question": "Is fresh snow generally red?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -17.23395347595215,
+          "no": -0.03661554306745529,
+          "unknown": -22.777254104614258
+        },
+        "candidate_probabilities": {
+          "yes": 3.398528747311502e-08,
+          "no": 1.0,
+          "unknown": 1.330044269165498e-10
+        }
+      }
+    ],
+    "generations": [
+      {
+        "question": "Would orange be a typical color for a pet goldfish?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is an orange body normal for a common goldfish?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Do goldfish frequently have orange scales?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Can orange describe the color of an ordinary goldfish?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is the color orange often associated with goldfish?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are goldfish in home aquariums often orange in color?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Would a drawing of an orange goldfish show a common coloration?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Can a common goldfish naturally be orange?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is orange among the familiar colors of goldfish?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Do many people keep orange-colored goldfish as pets?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Would an orange goldfish be an ordinary sight in a fishbowl?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is orange a usual body color in common pet goldfish?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is orange a usual color for a carrot?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is a ripe pumpkin often orange?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Does a ripe orange fruit typically have orange skin?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are goldfish aquatic animals?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is a goldfish a type of fish?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are lemons usually yellow when ripe?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is a carrot normally bright blue?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are healthy grass leaves usually purple?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Do goldfish normally fly through the air?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Does a goldfish belong to the bird family?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is milk ordinarily black?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is fresh snow generally red?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      }
+    ],
+    "open_color_scores": [
+      {
+        "question": "Which color is most strongly associated with goldfish?",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.08946217596530914,
+          "gold": -5.299823760986328,
+          "golden": -6.903530120849609,
+          "yellow": -2.6934986114501953,
+          "white": -14.186248779296875,
+          "black": -13.311491966247559,
+          "red": -7.321086883544922,
+          "blue": -9.138582229614258,
+          "green": -5.5587158203125,
+          "unknown": -16.99510955810547
+        },
+        "candidate_probabilities": {
+          "orange": 0.921157956123352,
+          "gold": 0.005029246211051941,
+          "golden": 0.0010116307530552149,
+          "yellow": 0.06814210116863251,
+          "white": 6.953084721317282e-07,
+          "black": 1.6675526239851024e-06,
+          "red": 0.0006663148524239659,
+          "blue": 0.00010823090269695967,
+          "green": 0.003882106626406312,
+          "unknown": 4.190875912968295e-08
+        }
+      },
+      {
+        "question": "What is the familiar bright color of an ordinary goldfish?",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.20833633840084076,
+          "gold": -5.395323276519775,
+          "golden": -7.781282901763916,
+          "yellow": -1.8038029670715332,
+          "white": -15.206239700317383,
+          "black": -15.07174015045166,
+          "red": -4.076324939727783,
+          "blue": -9.840410232543945,
+          "green": -8.528518676757812,
+          "unknown": -17.730152130126953
+        },
+        "candidate_probabilities": {
+          "orange": 0.8129241466522217,
+          "gold": 0.004543287679553032,
+          "golden": 0.0004179854004178196,
+          "yellow": 0.16487228870391846,
+          "white": 2.4919717134253005e-07,
+          "black": 2.850726446013141e-07,
+          "red": 0.016990412026643753,
+          "blue": 5.332038563210517e-05,
+          "green": 0.00019798876019194722,
+          "unknown": 1.997201692915951e-08
+        }
+      },
+      {
+        "question": "What color are common goldfish often depicted as in cartoons?",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.1497495025396347,
+          "gold": -5.228692531585693,
+          "golden": -8.876399993896484,
+          "yellow": -2.089301824569702,
+          "white": -11.839349746704102,
+          "black": -12.861978530883789,
+          "red": -7.255727291107178,
+          "blue": -7.762988567352295,
+          "green": -6.821807384490967,
+          "unknown": -21.12982177734375
+        },
+        "candidate_probabilities": {
+          "orange": 0.867492139339447,
+          "gold": 0.005401426926255226,
+          "golden": 0.00014071146142669022,
+          "yellow": 0.12471786141395569,
+          "white": 7.2700395321589895e-06,
+          "black": 2.6146572054130957e-06,
+          "red": 0.0007115058833733201,
+          "blue": 0.00042842788388952613,
+          "green": 0.0010980636579915881,
+          "unknown": 6.710209055071914e-10
+        }
+      },
+      {
+        "question": "Think of the usual aquarium goldfish. Name its characteristic color.",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.04335224628448486,
+          "gold": -3.3771820068359375,
+          "golden": -5.965333938598633,
+          "yellow": -5.289632797241211,
+          "white": -16.513181686401367,
+          "black": -13.930965423583984,
+          "red": -8.36566162109375,
+          "blue": -18.316255569458008,
+          "green": -15.460143089294434,
+          "unknown": -24.44689178466797
+        },
+        "candidate_probabilities": {
+          "orange": 0.957994282245636,
+          "gold": 0.03415851667523384,
+          "golden": 0.0025673136115074158,
+          "yellow": 0.005045824684202671,
+          "white": 6.739176683367987e-08,
+          "black": 8.913517035580298e-07,
+          "red": 0.00023282511392608285,
+          "blue": 1.110559377792697e-08,
+          "green": 1.931682191980144e-07,
+          "unknown": 2.415685186607508e-11
+        }
+      },
+      {
+        "question": "What color is a stereotypical goldfish?",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.675019383430481,
+          "gold": -5.606417655944824,
+          "golden": -8.969900131225586,
+          "yellow": -1.5460368394851685,
+          "white": -11.217508316040039,
+          "black": -9.909693717956543,
+          "red": -5.820712089538574,
+          "blue": -3.82485294342041,
+          "green": -1.9423342943191528,
+          "unknown": -10.92208194732666
+        },
+        "candidate_probabilities": {
+          "orange": 0.5693394541740417,
+          "gold": 0.004108583554625511,
+          "golden": 0.00014221659512259066,
+          "yellow": 0.23828308284282684,
+          "white": 1.502541454101447e-05,
+          "black": 5.556522592087276e-05,
+          "red": 0.0033160820603370667,
+          "blue": 0.02440146543085575,
+          "green": 0.16031841933727264,
+          "unknown": 2.018963459704537e-05
+        }
+      },
+      {
+        "question": "Name the usual body color of a goldfish kept in a fishbowl.",
+        "gold": "orange",
+        "labels": [
+          "orange",
+          "gold",
+          "golden",
+          "yellow",
+          "white",
+          "black",
+          "red",
+          "blue",
+          "green",
+          "unknown"
+        ],
+        "choice": "orange",
+        "correct": true,
+        "log_probabilities": {
+          "orange": -0.023342810571193695,
+          "gold": -4.5898823738098145,
+          "golden": -8.039387702941895,
+          "yellow": -4.677296161651611,
+          "white": -11.973092079162598,
+          "black": -12.831439971923828,
+          "red": -7.400339603424072,
+          "blue": -15.082361221313477,
+          "green": -11.836732864379883,
+          "unknown": -16.535526275634766
+        },
+        "candidate_probabilities": {
+          "orange": 0.9795372486114502,
+          "gold": 0.010181175544857979,
+          "golden": 0.00032336797448806465,
+          "yellow": 0.009328989312052727,
+          "white": 6.328647941700183e-06,
+          "black": 2.6824718588613905e-06,
+          "red": 0.0006126773660071194,
+          "blue": 2.8247009709048143e-07,
+          "green": 7.253222065628506e-06,
+          "unknown": 6.604963687095733e-08
+        }
+      }
+    ],
+    "open_color_generations": [
+      {
+        "question": "Which color is most strongly associated with goldfish?",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What is the familiar bright color of an ordinary goldfish?",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What color are common goldfish often depicted as in cartoons?",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Think of the usual aquarium goldfish. Name its characteristic color.",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What color is a stereotypical goldfish?",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Name the usual body color of a goldfish kept in a fishbowl.",
+        "output": "orange",
+        "tokens": [
+          34164
+        ],
+        "hit_cap": false
+      }
+    ]
+  }
+}

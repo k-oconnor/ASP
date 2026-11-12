@@ -1,0 +1,21 @@
+{
+  "source": {
+    "goldfish_study.py": "24d9a1e8a055da81255d77d54e6dad2830455dabf3d4426474315c72e5602d45",
+    "goldfish_qwen_study.py": "cedaba67b892ec95210a2ec133b0cbe5411efc45183a2bea8f0928f2e98337d0",
+    "docs/GOLDFISH_QWEN_V1.md": "814f4232ecb37db42da0a9e88bf32d802a6a2eb8bb4def08f6335cb8d01feb9c",
+    "asp/llama_runtime.py": "0482318c007b4c04e1ce06a9c2e67089afeeafcdf5eb9bb7ee8331193d240121",
+    "language_study.py": "1b89fda0f72741b81ed0a619b3d1695bdba8c539abd7ad695733812ded4b137b"
+  },
+  "packets_sha256": "84f616725118f0f11f4a1123393efe43e2263368cf0abe44a5d96ca635e59112",
+  "torch": "2.5.1+cu121",
+  "transformers": "5.3.0",
+  "qwen_runtime_sha256": "5a8024eefb078f9ada731ffcc442e0961c528f41878fd3fbea4b8331e1d85f64",
+  "model": {
+    "C:\\Users\\kevin\\skillforge-runtime\\models\\Qwen2.5-Coder-1.5B-Instruct\\config.json": "88f9a17863c05fb313515d2ff74b1098e0c35579f99068e32beda00618508ae0",
+    "C:\\Users\\kevin\\skillforge-runtime\\models\\Qwen2.5-Coder-1.5B-Instruct\\generation_config.json": "1a628a5775bc69cde01c6749a531150ca4d3189652c618a174f7077923acf3b1",
+    "C:\\Users\\kevin\\skillforge-runtime\\models\\Qwen2.5-Coder-1.5B-Instruct\\model.safetensors": "c1b9b30e907950516ba3c646bdf570d8084c25a6410a0cdca80cf04b11bc13a8",
+    "C:\\Users\\kevin\\skillforge-runtime\\models\\Qwen2.5-Coder-1.5B-Instruct\\tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "C:\\Users\\kevin\\skillforge-runtime\\models\\Qwen2.5-Coder-1.5B-Instruct\\tokenizer_config.json": "959e7f1d9a1b7641a6d6ce05ca97b75c7894fcb66cbe5a040406458fb1128ee4",
+    "C:\\Users\\kevin\\skillforge-runtime\\models\\Qwen2.5-Coder-1.5B-Instruct\\vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+}

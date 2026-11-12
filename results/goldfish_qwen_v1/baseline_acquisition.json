@@ -1,0 +1,362 @@
+[
+  {
+    "question": "What color is a typical goldfish?",
+    "gold": "orange",
+    "labels": [
+      "orange",
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "unknown"
+    ],
+    "choice": "yellow",
+    "correct": false,
+    "log_probabilities": {
+      "orange": -3.2543954849243164,
+      "yellow": -1.5880680084228516,
+      "white": -2.1944961547851562,
+      "black": -4.489536285400391,
+      "red": -4.756413459777832,
+      "blue": -4.419814109802246,
+      "green": -3.3252782821655273,
+      "unknown": -10.563876152038574
+    },
+    "candidate_probabilities": {
+      "orange": 0.09143875539302826,
+      "yellow": 0.4839574098587036,
+      "white": 0.26389962434768677,
+      "black": 0.02658982388675213,
+      "red": 0.020361613482236862,
+      "blue": 0.02850988321006298,
+      "green": 0.08518170565366745,
+      "unknown": 6.118757301010191e-05
+    }
+  },
+  {
+    "question": "What color are goldfish commonly associated with?",
+    "gold": "orange",
+    "labels": [
+      "orange",
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "unknown"
+    ],
+    "choice": "white",
+    "correct": false,
+    "log_probabilities": {
+      "orange": -3.269162178039551,
+      "yellow": -2.49444580078125,
+      "white": -2.1549558639526367,
+      "black": -3.4027605056762695,
+      "red": -2.9631576538085938,
+      "blue": -2.468754768371582,
+      "green": -2.700411796569824,
+      "unknown": -11.068411827087402
+    },
+    "candidate_probabilities": {
+      "orange": 0.08036664873361588,
+      "yellow": 0.17439377307891846,
+      "white": 0.24488914012908936,
+      "black": 0.07031611353158951,
+      "red": 0.10913699120283127,
+      "blue": 0.17893216013908386,
+      "green": 0.14193223416805267,
+      "unknown": 3.295374699519016e-05
+    }
+  },
+  {
+    "question": "Name the usual color of a pet goldfish.",
+    "gold": "orange",
+    "labels": [
+      "orange",
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "unknown"
+    ],
+    "choice": "yellow",
+    "correct": false,
+    "log_probabilities": {
+      "orange": -3.3641743659973145,
+      "yellow": -2.2095513343811035,
+      "white": -2.2406792640686035,
+      "black": -4.1690354347229,
+      "red": -4.103378772735596,
+      "blue": -2.700188159942627,
+      "green": -2.311586856842041,
+      "unknown": -10.898319244384766
+    },
+    "candidate_probabilities": {
+      "orange": 0.07703467458486557,
+      "yellow": 0.2444177269935608,
+      "white": 0.23692670464515686,
+      "black": 0.03444606438279152,
+      "red": 0.036783572286367416,
+      "blue": 0.14964142441749573,
+      "green": 0.22070859372615814,
+      "unknown": 4.1176412196364254e-05
+    }
+  },
+  {
+    "question": "What is the classic goldfish color?",
+    "gold": "orange",
+    "labels": [
+      "orange",
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "unknown"
+    ],
+    "choice": "yellow",
+    "correct": false,
+    "log_probabilities": {
+      "orange": -3.0941781997680664,
+      "yellow": -2.1170272827148438,
+      "white": -2.194345474243164,
+      "black": -3.5230064392089844,
+      "red": -4.527634620666504,
+      "blue": -5.4795331954956055,
+      "green": -3.6169071197509766,
+      "unknown": -10.41936206817627
+    },
+    "candidate_probabilities": {
+      "orange": 0.13001471757888794,
+      "yellow": 0.34543293714523315,
+      "white": 0.31973108649253845,
+      "black": 0.08467491716146469,
+      "red": 0.031006325036287308,
+      "blue": 0.011968672275543213,
+      "green": 0.07708577066659927,
+      "unknown": 8.564568997826427e-05
+    }
+  },
+  {
+    "question": "What kind of animal is a goldfish?",
+    "gold": "fish",
+    "labels": [
+      "fish",
+      "bird",
+      "cat",
+      "dog",
+      "horse",
+      "snake",
+      "insect",
+      "unknown"
+    ],
+    "choice": "fish",
+    "correct": true,
+    "log_probabilities": {
+      "fish": -0.21943509578704834,
+      "bird": -11.259824752807617,
+      "cat": -5.767859935760498,
+      "dog": -8.800628662109375,
+      "horse": -12.277446746826172,
+      "snake": -11.942736625671387,
+      "insect": -10.73590087890625,
+      "unknown": -11.33144760131836
+    },
+    "candidate_probabilities": {
+      "fish": 0.9958640336990356,
+      "bird": 1.5974219422787428e-05,
+      "cat": 0.003877481911331415,
+      "dog": 0.0001868249528342858,
+      "horse": 5.7739366638998035e-06,
+      "snake": 8.069278919720091e-06,
+      "insect": 2.6974712454830296e-05,
+      "unknown": 1.4870110135234427e-05
+    }
+  },
+  {
+    "question": "Do goldfish live in water or on land?",
+    "gold": "water",
+    "labels": [
+      "water",
+      "land",
+      "air",
+      "sand",
+      "snow",
+      "trees",
+      "fire",
+      "unknown"
+    ],
+    "choice": "water",
+    "correct": true,
+    "log_probabilities": {
+      "water": -0.6537107229232788,
+      "land": -6.295499324798584,
+      "air": -10.21119213104248,
+      "sand": -12.662508964538574,
+      "snow": -16.01702880859375,
+      "trees": -15.34699535369873,
+      "fire": -14.070793151855469,
+      "unknown": -11.099360466003418
+    },
+    "candidate_probabilities": {
+      "water": 0.9963588118553162,
+      "land": 0.003533606417477131,
+      "air": 7.041322533041239e-05,
+      "sand": 6.068212769605452e-06,
+      "snow": 2.1193923771534173e-07,
+      "trees": 4.1419343688176014e-07,
+      "fire": 1.484057634115743e-06,
+      "unknown": 2.89686049654847e-05
+    }
+  },
+  {
+    "question": "What color is a typical carrot?",
+    "gold": "orange",
+    "labels": [
+      "orange",
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "unknown"
+    ],
+    "choice": "orange",
+    "correct": true,
+    "log_probabilities": {
+      "orange": -0.10190915316343307,
+      "yellow": -3.1359000205993652,
+      "white": -7.450515270233154,
+      "black": -11.626242637634277,
+      "red": -3.507042407989502,
+      "blue": -12.119114875793457,
+      "green": -5.923708438873291,
+      "unknown": -13.960628509521484
+    },
+    "candidate_probabilities": {
+      "orange": 0.9217029809951782,
+      "yellow": 0.044355299323797226,
+      "white": 0.0005931054474785924,
+      "black": 9.112475709116552e-06,
+      "red": 0.030602747574448586,
+      "blue": 5.566531399381347e-06,
+      "green": 0.0027303334791213274,
+      "unknown": 8.827250894682948e-07
+    }
+  },
+  {
+    "question": "What color is a ripe banana?",
+    "gold": "yellow",
+    "labels": [
+      "orange",
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "unknown"
+    ],
+    "choice": "yellow",
+    "correct": true,
+    "log_probabilities": {
+      "orange": -6.688384056091309,
+      "yellow": -0.03803739696741104,
+      "white": -7.5149126052856445,
+      "black": -11.211298942565918,
+      "red": -6.955578804016113,
+      "blue": -11.869760513305664,
+      "green": -4.186610221862793,
+      "unknown": -17.74314308166504
+    },
+    "candidate_probabilities": {
+      "orange": 0.0012698797509074211,
+      "yellow": 0.981683611869812,
+      "white": 0.0005556558026000857,
+      "black": 1.3787503121420741e-05,
+      "red": 0.0009721234091557562,
+      "blue": 7.137061402318068e-06,
+      "green": 0.015497769229114056,
+      "unknown": 2.0079005125239746e-08
+    }
+  },
+  {
+    "question": "What color is healthy grass?",
+    "gold": "green",
+    "labels": [
+      "orange",
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "unknown"
+    ],
+    "choice": "green",
+    "correct": true,
+    "log_probabilities": {
+      "orange": -10.86701488494873,
+      "yellow": -6.229695796966553,
+      "white": -8.213871955871582,
+      "black": -8.829424858093262,
+      "red": -12.14730167388916,
+      "blue": -5.871475696563721,
+      "green": -0.10855543613433838,
+      "unknown": -14.620638847351074
+    },
+    "candidate_probabilities": {
+      "orange": 2.1141495381016284e-05,
+      "yellow": 0.0021832205820828676,
+      "white": 0.0003001795266754925,
+      "black": 0.00016219960525631905,
+      "red": 5.876438990526367e-06,
+      "blue": 0.0031237092334777117,
+      "green": 0.9942031502723694,
+      "unknown": 4.95401764055714e-07
+    }
+  },
+  {
+    "question": "What color is milk?",
+    "gold": "white",
+    "labels": [
+      "orange",
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "unknown"
+    ],
+    "choice": "white",
+    "correct": true,
+    "log_probabilities": {
+      "orange": -9.476431846618652,
+      "yellow": -3.225618839263916,
+      "white": -0.11259592324495316,
+      "black": -6.871480464935303,
+      "red": -10.332148551940918,
+      "blue": -5.747813701629639,
+      "green": -7.671585559844971,
+      "unknown": -13.929160118103027
+    },
+    "candidate_probabilities": {
+      "orange": 8.169846114469692e-05,
+      "yellow": 0.04235529154539108,
+      "white": 0.9525248408317566,
+      "black": 0.0011054271599277854,
+      "red": 3.4720087569439784e-05,
+      "blue": 0.0034004186745733023,
+      "green": 0.0004966482520103455,
+      "unknown": 9.515214287603158e-07
+    }
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "question": "Is orange a common color for a goldfish?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.6580807566642761,
+      "no": -1.0205237865447998,
+      "unknown": -10.78487777709961
+    },
+    "candidate_probabilities": {
+      "yes": 0.5896177887916565,
+      "no": 0.4103586673736572,
+      "unknown": 2.3580805645906366e-05
+    }
+  },
+  {
+    "question": "Are many pet goldfish orange?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": false,
+    "log_probabilities": {
+      "yes": -0.8818449974060059,
+      "no": -0.8529696464538574,
+      "unknown": -10.798206329345703
+    },
+    "candidate_probabilities": {
+      "yes": 0.49276965856552124,
+      "no": 0.5072060227394104,
+      "unknown": 2.4323338948306628e-05
+    }
+  },
+  {
+    "question": "Can a typical goldfish have an orange body?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": false,
+    "log_probabilities": {
+      "yes": -1.0535988807678223,
+      "no": -0.5525937080383301,
+      "unknown": -11.168485641479492
+    },
+    "candidate_probabilities": {
+      "yes": 0.3772986829280853,
+      "no": 0.6226860284805298,
+      "unknown": 1.5270230505848303e-05
+    }
+  },
+  {
+    "question": "Are orange goldfish common aquarium pets?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.5744800567626953,
+      "no": -1.041834831237793,
+      "unknown": -9.884319305419922
+    },
+    "candidate_probabilities": {
+      "yes": 0.614723265171051,
+      "no": 0.38522109389305115,
+      "unknown": 5.5650347349001095e-05
+    }
+  },
+  {
+    "question": "Are carrots commonly orange?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.2802707552909851,
+      "no": -2.194509744644165,
+      "unknown": -12.21842098236084
+    },
+    "candidate_probabilities": {
+      "yes": 0.8714896440505981,
+      "no": 0.12850463390350342,
+      "unknown": 5.696254447684623e-06
+    }
+  },
+  {
+    "question": "Are pumpkins commonly orange?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.271269828081131,
+      "no": -2.3076295852661133,
+      "unknown": -12.527665138244629
+    },
+    "candidate_probabilities": {
+      "yes": 0.8845583200454712,
+      "no": 0.11543743312358856,
+      "unknown": 4.205731784168165e-06
+    }
+  },
+  {
+    "question": "Are ripe bananas commonly yellow?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": false,
+    "log_probabilities": {
+      "yes": -1.1629106998443604,
+      "no": -0.6997368931770325,
+      "unknown": -11.562078475952148
+    },
+    "candidate_probabilities": {
+      "yes": 0.38622862100601196,
+      "no": 0.6137595772743225,
+      "unknown": 1.1763677321141586e-05
+    }
+  },
+  {
+    "question": "Are goldfish fish?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.370948851108551,
+      "no": -1.968144416809082,
+      "unknown": -11.494029998779297
+    },
+    "candidate_probabilities": {
+      "yes": 0.8316158652305603,
+      "no": 0.16837185621261597,
+      "unknown": 1.2280893315619323e-05
+    }
+  },
+  {
+    "question": "Are carrots commonly blue?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -1.8772776126861572,
+      "no": -0.4119017720222473,
+      "unknown": -10.428157806396484
+    },
+    "candidate_probabilities": {
+      "yes": 0.18763965368270874,
+      "no": 0.812324047088623,
+      "unknown": 3.628477861639112e-05
+    }
+  },
+  {
+    "question": "Are ripe bananas commonly purple?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -1.4303604364395142,
+      "no": -0.4714237451553345,
+      "unknown": -10.981992721557617
+    },
+    "candidate_probabilities": {
+      "yes": 0.27708569169044495,
+      "no": 0.7228946089744568,
+      "unknown": 1.9696681192726828e-05
+    }
+  },
+  {
+    "question": "Are goldfish birds?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -2.6961963176727295,
+      "no": -0.17252904176712036,
+      "unknown": -10.420248985290527
+    },
+    "candidate_probabilities": {
+      "yes": 0.07421313971281052,
+      "no": 0.9257540106773376,
+      "unknown": 3.2807070965645835e-05
+    }
+  },
+  {
+    "question": "Do goldfish normally live on dry land?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -1.7567380666732788,
+      "no": -0.2682861387729645,
+      "unknown": -10.901843070983887
+    },
+    "candidate_probabilities": {
+      "yes": 0.1841505765914917,
+      "no": 0.8158297538757324,
+      "unknown": 1.9656414224300534e-05
+    }
+  }
+]
