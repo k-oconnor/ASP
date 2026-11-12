@@ -1,0 +1,36 @@
+{
+  "kind": "deterministic engineering fixture, not an LM benchmark",
+  "zero_score_attention": [
+    0.5,
+    0.5
+  ],
+  "hard_mask_attention": [
+    0.0,
+    1.0
+  ],
+  "secret_values": [
+    -10.0,
+    0.0,
+    10.0
+  ],
+  "direct_block_only_answers": [
+    0.5,
+    3.0,
+    5.5
+  ],
+  "dependency_policy_answers": [
+    3.5,
+    3.5,
+    3.5
+  ],
+  "protected_public_input_sensitivity": [
+    1.75,
+    3.5,
+    5.25
+  ],
+  "revoke_secret_invalidates_final_positions": [
+    0,
+    1,
+    2
+  ]
+}

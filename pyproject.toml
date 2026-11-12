@@ -1,0 +1,5 @@
+[project]
+name = "attention-space-programming"
+version = "0.0.1"
+description = "Exploring programmable attention and explicit information-flow constraints"
+requires-python = ">=3.11"

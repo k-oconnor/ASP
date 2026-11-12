@@ -1,0 +1,14 @@
+{
+  "kind": "engineering validation",
+  "python": "3.11.9",
+  "tests_passed": 9,
+  "command": "python -m unittest discover -s tests -v",
+  "source_sha256": {
+    "asp/runtime.py": "45a23522fd7e7022c6502db72d7edd92ff1ed0e8cf1116719eca9c86d7d6b20d",
+    "explore.py": "f15c1e6c1b94bb9fb42fb852d994fed70c1b7f876144bef47839424ecabcf11d",
+    "tests/test_runtime.py": "7ce3552b0c91ef8e243b404b93949218ed90789d1778e9b945fd9ef5b2b36f82"
+  },
+  "training": false,
+  "pretrained_model_inference": false,
+  "paid_calls": 0
+}
