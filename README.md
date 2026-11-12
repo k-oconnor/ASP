@@ -28,6 +28,28 @@ This is a scalar, hand-built attention/residual graph, not a pretrained LM resul
 semantic privacy guarantee, or new capability claim. No training, model downloads
 or paid proposer calls are needed. See [recorded fixture results](results/fixture_v0.json).
 
+## Pretrained transformer integration
+
+The frozen SmolLM2-135M-Instruct integration is implemented and checked on four
+fixed synthetic token sequences. Isolation from prefill produced bit-identical
+protected logits under secret substitutions; direct masks and key-zeroing did
+not. Late masking left dependence in the cache; suffix invalidation/recomputation
+removed it in these checks. Model weights stayed unchanged. All 20 unit tests pass.
+
+These are implementation checks, not semantic privacy or language-utility results.
+Cached/full FP32 agreement uses a disclosed post-hoc tolerance; the original
+failure is preserved. See [results and limitations](docs/SMOLLM_RESULTS.md).
+
+Model integration requires the optional versions in `requirements-model.txt` and
+an existing local model directory. It does not download weights automatically.
+
+```sh
+python check_pretrained.py --model /path/to/SmolLM2-135M-Instruct --device cuda --output results/new_engineering_check
+```
+
+The stdlib-only fixture remains available without model dependencies via
+`python explore.py` and `python -m unittest discover -s tests -p test_runtime.py`.
+
 ## Guarantee boundary
 
 The target is noninterference: changing a protected input while holding permitted
@@ -37,16 +59,17 @@ is accounted for. Guessing a secret from permitted information or model weights
 is not excluded. Tests alone do not prove a universal semantic guarantee.
 
 No end-to-end transformer compiler or formal proof engine is implemented yet.
-The current Python API provides reference mask semantics, conservative dependency
-propagation, clearance checks and an invalidation plan. It does not execute cache
-rollback, identify semantic concepts, or implement a textual ASP language.
+The Python API provides reference dependency tracking plus a narrow Llama runtime
+with static region masks and conservative cache invalidation/recomputation. It
+does not identify semantic concepts or implement a textual ASP language.
 
 ## Research plan
 
 1. Validate reference semantics and document a conditional noninterference argument.
-2. Audit a small transformer's cross-token paths; implement static region masks
-   before prefill, then test cached generation against full recomputation.
-3. Add revocation with conservative suffix invalidation and recomputation.
+2. Implement static region masks and cache checks on a small transformer (initial
+   SmolLM engineering checks complete).
+3. Add revocation with conservative suffix invalidation and recomputation
+   (implemented in the narrow Llama runtime).
 4. Compare unmodified execution, key suppression, direct masks and complete policy
    enforcement on random-secret isolation and permitted-information utility.
 5. Only then explore authored KV payloads and scoped activation programs.

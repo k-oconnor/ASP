@@ -1,0 +1,5 @@
+# Exact versions used in the existing local engineering environment.
+# Install the CUDA-specific PyTorch build appropriate for your platform separately.
+torch==2.5.1
+transformers==5.3.0
+safetensors==0.8.0

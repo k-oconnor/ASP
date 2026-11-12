@@ -17,3 +17,14 @@ for work already explicitly authorized. Never silently retry paid calls.
 Keep checkpoints compact; no large model or dataset files in Git. Do not introduce
 external solvers into a task without disclosing their role. Keep full provenance
 for results; no claims of priority or superiority without supporting evidence.
+
+## November 12, 2026: SmolLM engineering integration
+
+User authorized proceeding with the small-transformer exploration. Implemented
+static region policies, zero-key control and conservative revocation/replay for
+local SmolLM2-135M-Instruct. Four synthetic-token engineering cases complete;
+20 tests pass. Exact same-shape protected-logit independence and unchanged weights.
+Original 5e-5 cached/full tolerance failed; unmodified model also exceeds it.
+Post-hoc v2 tolerance 1e-4 disclosed, original failure and diagnostic preserved.
+See docs/SMOLLM_RESULTS.md. No semantic benchmark, training or paid calls launched.
+No new benchmark is approved by this engineering completion.

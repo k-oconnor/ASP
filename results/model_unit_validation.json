@@ -1,0 +1,10 @@
+{
+  "tests_passed": 20,
+  "command": "python -m unittest discover -s tests -v",
+  "source_sha256": {
+    "asp/llama_runtime.py": "0482318c007b4c04e1ce06a9c2e67089afeeafcdf5eb9bb7ee8331193d240121",
+    "tests/test_llama_runtime.py": "1739ad84b52c117c2339887a5f4e42d5827a6348fc941ef6fcecc4c3160edf41",
+    "tests/test_runtime.py": "7ce3552b0c91ef8e243b404b93949218ed90789d1778e9b945fd9ef5b2b36f82"
+  },
+  "note": "20 passed after RoPE default-config validation fix; initial three configuration errors corrected before full-model checks."
+}

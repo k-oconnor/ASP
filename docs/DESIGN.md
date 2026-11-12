@@ -4,11 +4,11 @@
 
 | Operation | Contract | Current status |
 | --- | --- | --- |
-| deny_read(destination, source) | Remove specified attention edges | Reference mask semantics |
+| deny_read(destination, source) | Remove specified attention edges | Reference semantics and static Llama region masks |
 | require_clearance(destination, labels) | Reject disallowed source dependencies and tainted residuals | Reference Python implementation |
 | replace_value(slot, payload) | Scoped tensor replacement, no semantic promise | Proposed |
 | force_read(query, slot) | Override one head distribution, not model-wide execution | Proposed |
-| revoke(label) | Identify descendants, invalidate then recompute | Invalidation plan only |
+| revoke(label) | Identify descendants, invalidate then recompute | Reference plan plus conservative Llama suffix rebuild |
 | rollback(scope) | Restore runtime state; cannot retract visible output | Proposed |
 
 No parser is implemented. Masks operate before normalization. All-masked rows
@@ -51,7 +51,7 @@ revocation marks all three for invalidation. In the protected graph, the public
 signal survives. This is a correctness fixture with a chosen rule, not an
 experiment demonstrating learned behavior or model usefulness.
 
-## Next model-backed study (not launched)
+## Next language-task study (not launched)
 
 Freeze a small, locally available decoder; specify exact model/runtime identities.
 Use fresh random secrets, separately controlled public facts, and relay positions.
@@ -63,3 +63,5 @@ accuracy, latency and memory. Report policy enforcement separately from semantic
 No attention-derived access decision should inspect the secret's value. Do not
 smuggle a task solver into the policy engine. Define allow/deny regions explicitly
 for this first test; semantic region detection is a separate research problem.
+
+Full-model synthetic engineering checks now exist; see [SmolLM results](SMOLLM_RESULTS.md). These do not replace the proposed language-task study.

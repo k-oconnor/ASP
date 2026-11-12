@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "cases": 4,
+  "parameter_hash_before": "203c00da762c6287c04d030c5eaeb79934c5b860e1080140768e5923e73b764a",
+  "parameter_hash_after": "203c00da762c6287c04d030c5eaeb79934c5b860e1080140768e5923e73b764a",
+  "parameter_count": 134515008,
+  "weight_identity": true,
+  "hooks_removed": true,
+  "tolerance_cache_full": 0.0001,
+  "original_tolerance_cache_full": 5e-05,
+  "repair_note": "Original 5e-5 threshold also failed unmodified model; see preserved v1 parity diagnostic. Revised engineering tolerance 1e-4 is post-hoc, not a scientific success gate.",
+  "peak_allocated_bytes": 624253440,
+  "elapsed_seconds": 5.889999999999418,
+  "kind": "synthetic engineering checks, not semantic evaluation"
+}
