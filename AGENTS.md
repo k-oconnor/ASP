@@ -90,3 +90,14 @@ Rebuild/early exact paired logits12/12; late retains maxdiff2.64411. Fixed prote
 positions across variants; matcher policy decisions not covered by independence.
 Initial uppercase-token alignment failure before evaluation preserved; final
 results/term_access_v2 audited. Read docs/TERM_ACCESS_RESULTS.md.
+
+## Prior-art review recorded November 12, 2026
+
+Read docs/PRIOR_ART.md before framing novelty. What the Model Cannot See
+(arXiv2610.15883) closely overlaps span isolation and paired noninterference.
+Forgetting Without Restarting (2609.04875) overlaps cache crop/replay. Budgeted
+KV-Cache Repair (2610.17338) covers suffix contamination and selective refresh.
+AttnNI reports attention noninterference proofs and implementation. External
+experiments/proofs have not been independently reproduced or checked. Current ASP
+results establish independent implementation and small-scale validation. Novelty
+of a compositional interface remains unestablished.

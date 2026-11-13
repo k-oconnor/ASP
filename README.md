@@ -149,3 +149,12 @@ answers were malformed or invented names. Late masking retained paired logit
 dependence; rebuilding/early isolation gave exact paired logits12/12. This is
 prompt-span access control, not an output ban or pretrained knowledge erasure.
 See [full results and limitations](docs/TERM_ACCESS_RESULTS.md).
+
+## Prior art
+
+Span isolation, noninterference checks and cache replay have close precedents in
+2026 research. Our current experiments provide an independent implementation and
+small-scale validation of those mechanisms. The literature note maps each overlap,
+records verification limits, and identifies the comparison needed before claiming
+novelty for a compositional ASP interface.
+See [prior art and contribution scope](docs/PRIOR_ART.md).
