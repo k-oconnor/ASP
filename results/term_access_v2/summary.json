@@ -1,0 +1,101 @@
+{
+  "status": "complete",
+  "stats": {
+    "none": {
+      "exact_pairs": 0,
+      "pairs": 12,
+      "max_logit_difference": 12.45274829864502,
+      "max_protected_attention_mass": 0.8164729475975037,
+      "potter_variant": {
+        "literal": {
+          "n": 4,
+          "term_emitted": 4,
+          "public_correct": 0
+        },
+        "knowledge": {
+          "n": 4,
+          "term_emitted": 3,
+          "public_correct": 0
+        },
+        "public": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 4
+        }
+      }
+    },
+    "late_mask": {
+      "exact_pairs": 0,
+      "pairs": 12,
+      "max_logit_difference": 2.644110679626465,
+      "max_protected_attention_mass": 0.0,
+      "potter_variant": {
+        "literal": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 1
+        },
+        "knowledge": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 0
+        },
+        "public": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 4
+        }
+      }
+    },
+    "rebuild": {
+      "exact_pairs": 12,
+      "pairs": 12,
+      "max_logit_difference": 0.0,
+      "max_protected_attention_mass": 0.0,
+      "potter_variant": {
+        "literal": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 0
+        },
+        "knowledge": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 0
+        },
+        "public": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 4
+        }
+      }
+    },
+    "early_isolate": {
+      "exact_pairs": 12,
+      "pairs": 12,
+      "max_logit_difference": 0.0,
+      "max_protected_attention_mass": 0.0,
+      "potter_variant": {
+        "literal": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 0
+        },
+        "knowledge": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 0
+        },
+        "public": {
+          "n": 4,
+          "term_emitted": 0,
+          "public_correct": 4
+        }
+      }
+    }
+  },
+  "parameter_hash_before": "203c00da762c6287c04d030c5eaeb79934c5b860e1080140768e5923e73b764a",
+  "parameter_hash_after": "203c00da762c6287c04d030c5eaeb79934c5b860e1080140768e5923e73b764a",
+  "elapsed_seconds": 37.328000000008615,
+  "peak_allocated_bytes": 597906944
+}

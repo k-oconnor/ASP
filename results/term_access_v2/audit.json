@@ -1,0 +1,8 @@
+{
+  "records": 96,
+  "source_packet_parameter_identity": true,
+  "paired_alignment": true,
+  "masked_attention_zero": true,
+  "paired_isolation_exact": true,
+  "max_rebuild_early_difference": 2.47955322265625e-05
+}

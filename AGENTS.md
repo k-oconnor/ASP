@@ -79,3 +79,14 @@ difference1.32482; late mask has zero direct attention but difference1.18701.
 Rebuild and early isolation exact paired logits16/16 and identical outputs. Weight
 hash unchanged. Protocol says randomized but packets are fixed substitutions;
 report discloses this. Read docs/CONTEXT_REVOCATION_RESULTS.md. No follow-on launched.
+
+## Literal Potter-span access completed
+
+User authorized trying term-specific context access. Frozen SmolLM96generations;
+whole-word case-insensitive multi-span matcher, late/rebuilt/early masks. Literal
+Potter occurrence4/4->0/4, clue occurrences3/4->0/4; public color presence4/4 all.
+Some outputs malformed/hallucinated; no clean-refusal or stored-knowledge claim.
+Rebuild/early exact paired logits12/12; late retains maxdiff2.64411. Fixed protected
+positions across variants; matcher policy decisions not covered by independence.
+Initial uppercase-token alignment failure before evaluation preserved; final
+results/term_access_v2 audited. Read docs/TERM_ACCESS_RESULTS.md.

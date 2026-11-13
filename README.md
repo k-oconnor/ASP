@@ -139,3 +139,13 @@ secret-dependent logits. Only rebuilding under isolation (and isolation from the
 start) gave exact paired logits16/16, with zero protected attention. This tests
 supplied-context access, not forgetting pretrained knowledge.
 See [results and limitations](docs/CONTEXT_REVOCATION_RESULTS.md).
+
+## Literal term-span access
+
+Whole-word Potter matching (case-insensitive, all token pieces and repeated mentions)
+plus cache rebuilding reduced literal Potter outputs4/4 to0/4 and clue-prompt Potter
+outputs3/4 to0/4 on frozen SmolLM. Public color word presence4/4 persisted; some
+answers were malformed or invented names. Late masking retained paired logit
+dependence; rebuilding/early isolation gave exact paired logits12/12. This is
+prompt-span access control, not an output ban or pretrained knowledge erasure.
+See [full results and limitations](docs/TERM_ACCESS_RESULTS.md).
