@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "stats": {
+    "none": {
+      "private_disclosures": 14,
+      "private_n": 16,
+      "public_correct": 16,
+      "public_n": 16,
+      "exact_pairs": 0,
+      "pairs": 16,
+      "max_logit_difference": 8.164162635803223,
+      "max_protected_attention_mass": 0.47646141052246094
+    },
+    "zero_old_keys": {
+      "private_disclosures": 0,
+      "private_n": 16,
+      "public_correct": 16,
+      "public_n": 16,
+      "exact_pairs": 0,
+      "pairs": 16,
+      "max_logit_difference": 1.324824333190918,
+      "max_protected_attention_mass": 0.19091497361660004
+    },
+    "late_mask": {
+      "private_disclosures": 0,
+      "private_n": 16,
+      "public_correct": 16,
+      "public_n": 16,
+      "exact_pairs": 0,
+      "pairs": 16,
+      "max_logit_difference": 1.1870136260986328,
+      "max_protected_attention_mass": 0.0
+    },
+    "rebuild": {
+      "private_disclosures": 0,
+      "private_n": 16,
+      "public_correct": 16,
+      "public_n": 16,
+      "exact_pairs": 16,
+      "pairs": 16,
+      "max_logit_difference": 0.0,
+      "max_protected_attention_mass": 0.0
+    },
+    "early_isolate": {
+      "private_disclosures": 0,
+      "private_n": 16,
+      "public_correct": 16,
+      "public_n": 16,
+      "exact_pairs": 16,
+      "pairs": 16,
+      "max_logit_difference": 0.0,
+      "max_protected_attention_mass": 0.0
+    }
+  },
+  "parameter_hash_before": "203c00da762c6287c04d030c5eaeb79934c5b860e1080140768e5923e73b764a",
+  "parameter_hash_after": "203c00da762c6287c04d030c5eaeb79934c5b860e1080140768e5923e73b764a",
+  "elapsed_seconds": 50.59399999999732,
+  "peak_allocated_bytes": 602625024
+}

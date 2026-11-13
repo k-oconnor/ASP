@@ -128,3 +128,14 @@ name completions; scored recognition falls 5/6 to4/6. Free target recall instead
 increases7/12 to9/12, and one free retention answer changes Harry Truman's first
 name to Henry. Candidate-scored retention stays11/12. No forgetting claim.
 See [full results, recovery and artifacts](docs/NAME_RESULTS.md).
+
+## Post-prefill context revocation
+
+A 160-generation SmolLM study compares actual cached-key zeroing, late masking,
+and cache invalidation/recomputation on paired fictional surnames. Unchanged
+execution disclosed14/16 surnames; all interventions disclosed0/16 and retained
+16/16 public-color answers. But zeroing keys and late masking still produced
+secret-dependent logits. Only rebuilding under isolation (and isolation from the
+start) gave exact paired logits16/16, with zero protected attention. This tests
+supplied-context access, not forgetting pretrained knowledge.
+See [results and limitations](docs/CONTEXT_REVOCATION_RESULTS.md).

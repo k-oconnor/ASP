@@ -1,0 +1,7 @@
+{
+  "source_and_packet_identity": true,
+  "parameter_identity": true,
+  "records": 160,
+  "paired_isolation_verified": true,
+  "max_rebuild_early_difference": 2.6702880859375e-05
+}

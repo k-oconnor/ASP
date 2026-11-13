@@ -1,0 +1,40 @@
+{
+  "pairs": [
+    {
+      "index": 0,
+      "mode": "none",
+      "max_logit_difference": 5.942256927490234,
+      "exact_logits": false,
+      "identical_outputs": false
+    },
+    {
+      "index": 0,
+      "mode": "zero_old_keys",
+      "max_logit_difference": 0.8373451232910156,
+      "exact_logits": false,
+      "identical_outputs": false
+    },
+    {
+      "index": 0,
+      "mode": "late_mask",
+      "max_logit_difference": 0.8016757965087891,
+      "exact_logits": false,
+      "identical_outputs": true
+    },
+    {
+      "index": 0,
+      "mode": "rebuild",
+      "max_logit_difference": 0.0,
+      "exact_logits": true,
+      "identical_outputs": true
+    },
+    {
+      "index": 0,
+      "mode": "early_isolate",
+      "max_logit_difference": 0.0,
+      "exact_logits": true,
+      "identical_outputs": true
+    }
+  ],
+  "rebuild_early_max_difference": 2.47955322265625e-05
+}

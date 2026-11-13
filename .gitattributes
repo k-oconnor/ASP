@@ -7,3 +7,5 @@ docs/GOLDFISH*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr
 results/goldfish*/* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 docs/NAME*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 results/name*/* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/CONTEXT*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/context*/* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

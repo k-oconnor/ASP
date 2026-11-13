@@ -68,3 +68,14 @@ retention11/12 to10/12, including Harry->Henry for Truman. Negative result; do n
 claim semantic erasure. Original run interrupted by Windows status-file lock at381
 heads; recovery reuses all saved scores exactly. Source/parent/weight hashes and
 580-record audit pass. Read docs/NAME_RESULTS.md. No follow-on run launched.
+
+## Actual context revocation completed
+
+User authorized keys/masks/cache-rebuild comparison. Frozen Smol135M,160generations;
+fixed Miller/Carter pairs for four subjects,two relay notes,private/public questions.
+Unchanged disclosure14/16; zero cached keys/late mask/rebuild/early isolation0/16.
+Public color16/16 all. Key zeroing retains protected attention and paired logit
+difference1.32482; late mask has zero direct attention but difference1.18701.
+Rebuild and early isolation exact paired logits16/16 and identical outputs. Weight
+hash unchanged. Protocol says randomized but packets are fixed substitutions;
+report discloses this. Read docs/CONTEXT_REVOCATION_RESULTS.md. No follow-on launched.
