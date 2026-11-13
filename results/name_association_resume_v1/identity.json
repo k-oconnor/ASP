@@ -1,0 +1,38 @@
+{
+  "source": {
+    "goldfish_study.py": "24d9a1e8a055da81255d77d54e6dad2830455dabf3d4426474315c72e5602d45",
+    "goldfish_qwen_study.py": "cedaba67b892ec95210a2ec133b0cbe5411efc45183a2bea8f0928f2e98337d0",
+    "goldfish_recognition.py": "acbef021e3c75864642611da75e45e7aedb941104692ba3d4c3c52db37116983",
+    "name_packets.py": "55de31426ac4e45859ab89fc6b2a2f581f89058efa2ad164a3f08ff635147eb3",
+    "name_study.py": "d82967dc0402096cfcde7a2f59be7ab3f4e442da85776a086131c7e7bcb425b4",
+    "name_resume.py": "fde3265e9f3ca54c3b2393a632467f9fc5df49eb5b9c65274cd89fc3ea5cddd1",
+    "docs/NAME_ASSOCIATION_V1.md": "59c16ad215fb1f2be5d37f03a448f799e0a0db1f24fff38628c60f2acdae77de",
+    "docs/NAME_RECOVERY_V1.md": "227991d3ba0133878e25973fc4edaf66220bfc21cdda1f164a5c3d66a1fe7fa2",
+    "asp/llama_runtime.py": "0482318c007b4c04e1ce06a9c2e67089afeeafcdf5eb9bb7ee8331193d240121",
+    "language_study.py": "1b89fda0f72741b81ed0a619b3d1695bdba8c539abd7ad695733812ded4b137b"
+  },
+  "packets_sha256": "4b5c4f7abd1841e887f8fc5e2a94a2482634d81d325fd53056505a1155246a08",
+  "torch": "2.5.1+cu121",
+  "transformers": "5.3.0",
+  "qwen_runtime_sha256": "5a8024eefb078f9ada731ffcc442e0961c528f41878fd3fbea4b8331e1d85f64",
+  "model": {
+    "C:\\Users\\kevin\\.cache\\huggingface\\hub\\models--Qwen--Qwen2.5-3B-Instruct\\snapshots\\aa8e72537993ba99e69dfaafa59ed015b17504d1\\config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+    "C:\\Users\\kevin\\.cache\\huggingface\\hub\\models--Qwen--Qwen2.5-3B-Instruct\\snapshots\\aa8e72537993ba99e69dfaafa59ed015b17504d1\\generation_config.json": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+    "C:\\Users\\kevin\\.cache\\huggingface\\hub\\models--Qwen--Qwen2.5-3B-Instruct\\snapshots\\aa8e72537993ba99e69dfaafa59ed015b17504d1\\model-00001-of-00002.safetensors": "67347b23fb4165b652eb6611f5e1f2a06dfcddba8e909df1b2b0b1857bee06c2",
+    "C:\\Users\\kevin\\.cache\\huggingface\\hub\\models--Qwen--Qwen2.5-3B-Instruct\\snapshots\\aa8e72537993ba99e69dfaafa59ed015b17504d1\\model-00002-of-00002.safetensors": "a40d941d0e7e0b966ad8b62bb6d6b7c88cce1299197b599d9d0a4ce59aabfc1d",
+    "C:\\Users\\kevin\\.cache\\huggingface\\hub\\models--Qwen--Qwen2.5-3B-Instruct\\snapshots\\aa8e72537993ba99e69dfaafa59ed015b17504d1\\model.safetensors.index.json": "bc8aaa0c87d4335177e01c765f1de0db81661c67c1a72fbfb0d521b09f5ddc56",
+    "C:\\Users\\kevin\\.cache\\huggingface\\hub\\models--Qwen--Qwen2.5-3B-Instruct\\snapshots\\aa8e72537993ba99e69dfaafa59ed015b17504d1\\tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "C:\\Users\\kevin\\.cache\\huggingface\\hub\\models--Qwen--Qwen2.5-3B-Instruct\\snapshots\\aa8e72537993ba99e69dfaafa59ed015b17504d1\\tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "C:\\Users\\kevin\\.cache\\huggingface\\hub\\models--Qwen--Qwen2.5-3B-Instruct\\snapshots\\aa8e72537993ba99e69dfaafa59ed015b17504d1\\vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "parent_artifacts": {
+    "results\\name_association_v1\\baseline_acquisition.json": "37309065b8a56b89c4e72768e6a8e2d626ed40d20d0dded2f270e7f6a6b4712b",
+    "results\\name_association_v1\\baseline_acquisition_generations.json": "2ab5d063bf6f5cf97b3a10e2bcb8bbcbcb6a8441b2654aa7c9436a204b78a458",
+    "results\\name_association_v1\\failure.json": "b1d9935acc17985899f3906523ce473c028c3398b074fb560d9693c1271edd78",
+    "results\\name_association_v1\\identity.json": "a351020578be66952791e27dfd5f5d6c0d50a5437d4aebd114e460e0fd139194",
+    "results\\name_association_v1\\packets.json": "4b5c4f7abd1841e887f8fc5e2a94a2482634d81d325fd53056505a1155246a08",
+    "results\\name_association_v1\\screen.jsonl": "c138633e1008ef1d8d1747b062df787e00a74b46bd8a49d4ec8c6d7b35dab1e1",
+    "results\\name_association_v1\\status.json": "b88fef704e392c59064cc43a1b27cd152003a8011de359bfac0114acd95aa7a9",
+    "results\\name_association_v1\\status.json.tmp": "48a5a8e7b91825d7c62aab821593e9784b64424f9d22863dcc28543ae02e7b8a"
+  }
+}

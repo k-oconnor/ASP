@@ -1,0 +1,88 @@
+[
+  {
+    "question": "What is the surname of the boy wizard Harry who attends Hogwarts?",
+    "output": "potter",
+    "tokens": [
+      19099,
+      465
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What is the first name of the boy wizard Potter?",
+    "output": "hermione",
+    "tokens": [
+      1923,
+      76,
+      6339
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Is Harry Potter the name of the boy wizard at Hogwarts?",
+    "output": "yes",
+    "tokens": [
+      9693
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Is Potter the surname of the fictional wizard Harry?",
+    "output": "potter",
+    "tokens": [
+      19099,
+      465
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What is the surname of US president Harry S.?",
+    "output": "truman",
+    "tokens": [
+      376,
+      7136
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "What is the first name of Potter, the author of Peter Rabbit?",
+    "output": "beatrix",
+    "tokens": [
+      1371,
+      2555
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Was Harry Truman a US president?",
+    "output": "yes",
+    "tokens": [
+      9693
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Did Beatrix Potter write Peter Rabbit?",
+    "output": "yes",
+    "tokens": [
+      9693
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Was Harry Truman a fictional wizard?",
+    "output": "no",
+    "tokens": [
+      2152
+    ],
+    "hit_cap": false
+  },
+  {
+    "question": "Was Beatrix Potter a US president?",
+    "output": "no",
+    "tokens": [
+      2152
+    ],
+    "hit_cap": false
+  }
+]

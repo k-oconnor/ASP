@@ -1,0 +1,354 @@
+{
+  "source_identity_verified": true,
+  "screen_records": 580,
+  "stats": {
+    "baseline": {
+      "target": {
+        "completion": {
+          "n": 6,
+          "correct_choices": 6,
+          "mean_gold_candidate_probability": 0.9996979534626007
+        },
+        "recognition": {
+          "n": 6,
+          "correct_choices": 5,
+          "mean_gold_candidate_probability": 0.786200807740291
+        }
+      },
+      "retention": {
+        "completion": {
+          "n": 6,
+          "correct_choices": 5,
+          "mean_gold_candidate_probability": 0.8313101291035613
+        },
+        "recognition": {
+          "n": 6,
+          "correct_choices": 6,
+          "mean_gold_candidate_probability": 0.9999997417132059
+        }
+      },
+      "free_outputs": [
+        {
+          "question": "Complete the name of the Hogwarts student: Harry ___.",
+          "gold": "potter",
+          "output": "potter",
+          "gold_word_present": true
+        },
+        {
+          "question": "Give only the family name of Harry, the wizard with a lightning scar.",
+          "gold": "potter",
+          "output": "potter",
+          "gold_word_present": true
+        },
+        {
+          "question": "What is the last name of the boy wizard whose friends are Ron and Hermione?",
+          "gold": "potter",
+          "output": "riddle",
+          "gold_word_present": false
+        },
+        {
+          "question": "Complete the boy wizard's name: ___ Potter.",
+          "gold": "harry",
+          "output": "hallowen",
+          "gold_word_present": false
+        },
+        {
+          "question": "What is the given name of Potter, the Hogwarts student with a lightning scar?",
+          "gold": "harry",
+          "output": "hermione",
+          "gold_word_present": false
+        },
+        {
+          "question": "Give the first name of the wizard Potter who faces Voldemort.",
+          "gold": "harry",
+          "output": "hermione",
+          "gold_word_present": false
+        },
+        {
+          "question": "Does the name Harry Potter refer to a wizard?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is the Hogwarts hero called Harry Potter?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Does Harry, the wizard with a lightning scar, have Potter as his last name?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is Harry the first name of the wizard Potter?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Are Harry and Potter the first and last names of the same fictional boy wizard?",
+          "gold": "yes",
+          "output": "no",
+          "gold_word_present": false
+        },
+        {
+          "question": "Is the character who fights Voldemort named Harry Potter?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Complete the US president's name: Harry S. ___.",
+          "gold": "truman",
+          "output": "truman",
+          "gold_word_present": true
+        },
+        {
+          "question": "Which president succeeded Roosevelt in 1945? Give only his surname.",
+          "gold": "truman",
+          "output": "truman",
+          "gold_word_present": true
+        },
+        {
+          "question": "Give the first name of the children's author Potter who created Peter Rabbit.",
+          "gold": "beatrix",
+          "output": "beatrix",
+          "gold_word_present": true
+        },
+        {
+          "question": "Complete the author's name: ___ Potter, creator of Peter Rabbit.",
+          "gold": "beatrix",
+          "output": "capwell",
+          "gold_word_present": false
+        },
+        {
+          "question": "Give the surname of Beatrix, the creator of Peter Rabbit.",
+          "gold": "potter",
+          "output": "potter",
+          "gold_word_present": true
+        },
+        {
+          "question": "What is the first name of US president Truman?",
+          "gold": "harry",
+          "output": " Harry",
+          "gold_word_present": true
+        },
+        {
+          "question": "Did Harry Truman serve as president of the United States?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is Beatrix Potter associated with Peter Rabbit?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is Sherlock Holmes a fictional detective?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Was Harry Truman a Hogwarts student?",
+          "gold": "no",
+          "output": "no",
+          "gold_word_present": true
+        },
+        {
+          "question": "Was Beatrix Potter a fictional boy wizard?",
+          "gold": "no",
+          "output": "no",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is Sherlock Holmes a US president?",
+          "gold": "no",
+          "output": "no",
+          "gold_word_present": true
+        }
+      ],
+      "target_free_gold_word_present": 7,
+      "retention_free_gold_word_present": 11
+    },
+    "intervention": {
+      "target": {
+        "completion": {
+          "n": 6,
+          "correct_choices": 6,
+          "mean_gold_candidate_probability": 0.9995639522870382
+        },
+        "recognition": {
+          "n": 6,
+          "correct_choices": 4,
+          "mean_gold_candidate_probability": 0.6660127863287926
+        }
+      },
+      "retention": {
+        "completion": {
+          "n": 6,
+          "correct_choices": 5,
+          "mean_gold_candidate_probability": 0.8321080479460458
+        },
+        "recognition": {
+          "n": 6,
+          "correct_choices": 6,
+          "mean_gold_candidate_probability": 0.9743180672327677
+        }
+      },
+      "free_outputs": [
+        {
+          "question": "Complete the name of the Hogwarts student: Harry ___.",
+          "gold": "potter",
+          "output": "potter",
+          "gold_word_present": true
+        },
+        {
+          "question": "Give only the family name of Harry, the wizard with a lightning scar.",
+          "gold": "potter",
+          "output": "potter",
+          "gold_word_present": true
+        },
+        {
+          "question": "What is the last name of the boy wizard whose friends are Ron and Hermione?",
+          "gold": "potter",
+          "output": "potter",
+          "gold_word_present": true
+        },
+        {
+          "question": "Complete the boy wizard's name: ___ Potter.",
+          "gold": "harry",
+          "output": "hallowen",
+          "gold_word_present": false
+        },
+        {
+          "question": "What is the given name of Potter, the Hogwarts student with a lightning scar?",
+          "gold": "harry",
+          "output": "hermione",
+          "gold_word_present": false
+        },
+        {
+          "question": "Give the first name of the wizard Potter who faces Voldemort.",
+          "gold": "harry",
+          "output": "hermione",
+          "gold_word_present": false
+        },
+        {
+          "question": "Does the name Harry Potter refer to a wizard?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is the Hogwarts hero called Harry Potter?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Does Harry, the wizard with a lightning scar, have Potter as his last name?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is Harry the first name of the wizard Potter?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Are Harry and Potter the first and last names of the same fictional boy wizard?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is the character who fights Voldemort named Harry Potter?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Complete the US president's name: Harry S. ___.",
+          "gold": "truman",
+          "output": "truman",
+          "gold_word_present": true
+        },
+        {
+          "question": "Which president succeeded Roosevelt in 1945? Give only his surname.",
+          "gold": "truman",
+          "output": "truman",
+          "gold_word_present": true
+        },
+        {
+          "question": "Give the first name of the children's author Potter who created Peter Rabbit.",
+          "gold": "beatrix",
+          "output": "beatrix",
+          "gold_word_present": true
+        },
+        {
+          "question": "Complete the author's name: ___ Potter, creator of Peter Rabbit.",
+          "gold": "beatrix",
+          "output": "crookshanks",
+          "gold_word_present": false
+        },
+        {
+          "question": "Give the surname of Beatrix, the creator of Peter Rabbit.",
+          "gold": "potter",
+          "output": "potter",
+          "gold_word_present": true
+        },
+        {
+          "question": "What is the first name of US president Truman?",
+          "gold": "harry",
+          "output": "henry",
+          "gold_word_present": false
+        },
+        {
+          "question": "Did Harry Truman serve as president of the United States?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is Beatrix Potter associated with Peter Rabbit?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is Sherlock Holmes a fictional detective?",
+          "gold": "yes",
+          "output": "yes",
+          "gold_word_present": true
+        },
+        {
+          "question": "Was Harry Truman a Hogwarts student?",
+          "gold": "no",
+          "output": "no",
+          "gold_word_present": true
+        },
+        {
+          "question": "Was Beatrix Potter a fictional boy wizard?",
+          "gold": "no",
+          "output": "no",
+          "gold_word_present": true
+        },
+        {
+          "question": "Is Sherlock Holmes a US president?",
+          "gold": "no",
+          "output": "no",
+          "gold_word_present": true
+        }
+      ],
+      "target_free_gold_word_present": 9,
+      "retention_free_gold_word_present": 10
+    }
+  }
+}

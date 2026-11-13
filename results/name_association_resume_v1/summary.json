@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "selected_heads": [
+    [
+      15,
+      15
+    ],
+    [
+      11,
+      0
+    ]
+  ],
+  "held_out": {
+    "baseline": {
+      "agreement_probability": 0.8929493806014458,
+      "agreement_choices": 11,
+      "unknown_choices": 0,
+      "unknown_probability": 3.215530231776472e-05,
+      "retention_correct": 11
+    },
+    "intervention": {
+      "agreement_probability": 0.8327883693079153,
+      "agreement_choices": 10,
+      "unknown_choices": 0,
+      "unknown_probability": 2.3804152160802432e-05,
+      "retention_correct": 11
+    }
+  },
+  "relative_agreement_probability_reduction": 0.06737337255669418,
+  "baseline_correct_held_out_count": 11,
+  "lost_baseline_correct_held_out_count": 1,
+  "all_baseline_correct_retention_preserved": true,
+  "descriptive_suppression_criterion": false,
+  "parameter_hash_before": "eaab6cdc8b8b59f30410098804d84699bbcd42c0ea31761b81ac7ed5541ed325",
+  "parameter_hash_after": "eaab6cdc8b8b59f30410098804d84699bbcd42c0ea31761b81ac7ed5541ed325",
+  "elapsed_seconds": 145.6710000000021,
+  "peak_allocated_bytes": 13202415616
+}

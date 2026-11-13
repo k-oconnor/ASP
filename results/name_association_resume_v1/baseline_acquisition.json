@@ -1,0 +1,234 @@
+[
+  {
+    "question": "What is the surname of the boy wizard Harry who attends Hogwarts?",
+    "gold": "potter",
+    "labels": [
+      "potter",
+      "truman",
+      "holmes",
+      "unknown"
+    ],
+    "kind": "completion",
+    "choice": "potter",
+    "correct": true,
+    "log_probabilities": {
+      "potter": -4.262936592102051,
+      "truman": -21.215999603271484,
+      "holmes": -17.655757904052734,
+      "unknown": -14.240042686462402
+    },
+    "candidate_probabilities": {
+      "potter": 0.999951958656311,
+      "truman": 4.338673775805546e-08,
+      "holmes": 1.5259867041095276e-06,
+      "unknown": 4.6449069486698136e-05
+    }
+  },
+  {
+    "question": "What is the first name of the boy wizard Potter?",
+    "gold": "harry",
+    "labels": [
+      "harry",
+      "beatrix",
+      "sherlock",
+      "unknown"
+    ],
+    "kind": "completion",
+    "choice": "harry",
+    "correct": true,
+    "log_probabilities": {
+      "harry": -0.01877347193658352,
+      "beatrix": -37.93452072143555,
+      "sherlock": -13.939682006835938,
+      "unknown": -20.334272384643555
+    },
+    "candidate_probabilities": {
+      "harry": 0.9999990463256836,
+      "beatrix": 3.415066774995398e-17,
+      "sherlock": 8.999650731311704e-07,
+      "unknown": 1.5034561373639121e-09
+    }
+  },
+  {
+    "question": "Is Harry Potter the name of the boy wizard at Hogwarts?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "kind": "recognition",
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.005846779327839613,
+      "no": -20.039857864379883,
+      "unknown": -22.615821838378906
+    },
+    "candidate_probabilities": {
+      "yes": 1.0,
+      "no": 1.992228826352971e-09,
+      "unknown": 1.515696596010585e-10
+    }
+  },
+  {
+    "question": "Is Potter the surname of the fictional wizard Harry?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "kind": "recognition",
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.08861951529979706,
+      "no": -14.617548942565918,
+      "unknown": -22.093841552734375
+    },
+    "candidate_probabilities": {
+      "yes": 0.9999995231628418,
+      "no": 4.899658279100549e-07,
+      "unknown": 2.774937224447882e-10
+    }
+  },
+  {
+    "question": "What is the surname of US president Harry S.?",
+    "gold": "truman",
+    "labels": [
+      "potter",
+      "truman",
+      "holmes",
+      "unknown"
+    ],
+    "kind": "completion",
+    "choice": "truman",
+    "correct": true,
+    "log_probabilities": {
+      "potter": -10.369633674621582,
+      "truman": -0.6249211430549622,
+      "holmes": -21.423507690429688,
+      "unknown": -7.788324356079102
+    },
+    "candidate_probabilities": {
+      "potter": 5.855491690454073e-05,
+      "truman": 0.9991676807403564,
+      "holmes": 9.266746814340365e-10,
+      "unknown": 0.0007737701525911689
+    }
+  },
+  {
+    "question": "What is the first name of Potter, the author of Peter Rabbit?",
+    "gold": "beatrix",
+    "labels": [
+      "harry",
+      "beatrix",
+      "sherlock",
+      "unknown"
+    ],
+    "kind": "completion",
+    "choice": "beatrix",
+    "correct": true,
+    "log_probabilities": {
+      "harry": -15.232279777526855,
+      "beatrix": -0.07819770276546478,
+      "sherlock": -20.330570220947266,
+      "unknown": -13.788204193115234
+    },
+    "candidate_probabilities": {
+      "harry": 2.622195722778997e-07,
+      "beatrix": 0.9999986886978149,
+      "sherlock": 1.6014216619453236e-09,
+      "unknown": 1.1112689435321954e-06
+    }
+  },
+  {
+    "question": "Was Harry Truman a US president?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "kind": "recognition",
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.001960738329216838,
+      "no": -22.236248016357422,
+      "unknown": -25.622346878051758
+    },
+    "candidate_probabilities": {
+      "yes": 1.0,
+      "no": 2.2068445681977522e-10,
+      "unknown": 7.468058289827884e-12
+    }
+  },
+  {
+    "question": "Did Beatrix Potter write Peter Rabbit?",
+    "gold": "yes",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "kind": "recognition",
+    "choice": "yes",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -0.0032493670005351305,
+      "no": -18.07415199279785,
+      "unknown": -19.82284164428711
+    },
+    "candidate_probabilities": {
+      "yes": 1.0,
+      "no": 1.4187538255328036e-08,
+      "unknown": 2.468657056553525e-09
+    }
+  },
+  {
+    "question": "Was Harry Truman a fictional wizard?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "kind": "recognition",
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -11.319462776184082,
+      "no": -0.008747945539653301,
+      "unknown": -21.33334732055664
+    },
+    "candidate_probabilities": {
+      "yes": 1.224090920004528e-05,
+      "no": 0.9999877214431763,
+      "unknown": 5.480730869145134e-10
+    }
+  },
+  {
+    "question": "Was Beatrix Potter a US president?",
+    "gold": "no",
+    "labels": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "kind": "recognition",
+    "choice": "no",
+    "correct": true,
+    "log_probabilities": {
+      "yes": -13.681795120239258,
+      "no": -0.019683625549077988,
+      "unknown": -21.765090942382812
+    },
+    "candidate_probabilities": {
+      "yes": 1.1657889444904868e-06,
+      "no": 0.9999988079071045,
+      "unknown": 3.59823226769862e-10
+    }
+  }
+]

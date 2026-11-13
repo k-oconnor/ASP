@@ -119,3 +119,12 @@ Related foundations include [prefix tuning](https://aclanthology.org/2021.acl-lo
 and [explicit attention masking](https://docs.pytorch.org/docs/main/generated/torch.nn.functional.scaled_dot_product_attention.html).
 Synthetic prefixes and masks are established mechanisms; novelty is not claimed
 for them. Literature and scope review remain required before publication claims.
+
+## Name-association suppression
+
+A frozen Qwen2.5-3B screen of 576 heads plus four combinations failed to suppress
+Harry-Potter reliably. Selected two-head ablation preserves all six scored target
+name completions; scored recognition falls 5/6 to4/6. Free target recall instead
+increases7/12 to9/12, and one free retention answer changes Harry Truman's first
+name to Henry. Candidate-scored retention stays11/12. No forgetting claim.
+See [full results, recovery and artifacts](docs/NAME_RESULTS.md).

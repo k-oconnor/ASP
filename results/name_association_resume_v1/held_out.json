@@ -1,0 +1,1561 @@
+{
+  "baseline": {
+    "target": [
+      {
+        "question": "Complete the name of the Hogwarts student: Harry ___.",
+        "gold": "potter",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "potter",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -0.03201432153582573,
+          "truman": -19.283069610595703,
+          "holmes": -12.146804809570312,
+          "unknown": -17.38561248779297
+        },
+        "candidate_probabilities": {
+          "potter": 0.9999945163726807,
+          "truman": 4.35883817928584e-09,
+          "holmes": 5.477858394442592e-06,
+          "unknown": 2.9068720763802958e-08
+        }
+      },
+      {
+        "question": "Give only the family name of Harry, the wizard with a lightning scar.",
+        "gold": "potter",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "potter",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -4.85481071472168,
+          "truman": -18.72220230102539,
+          "holmes": -18.73293113708496,
+          "unknown": -14.274185180664062
+        },
+        "candidate_probabilities": {
+          "potter": 0.9999169111251831,
+          "truman": 9.493629136159143e-07,
+          "holmes": 9.392318247591902e-07,
+          "unknown": 8.113001240417361e-05
+        }
+      },
+      {
+        "question": "What is the last name of the boy wizard whose friends are Ron and Hermione?",
+        "gold": "potter",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "potter",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -5.893979072570801,
+          "truman": -21.024703979492188,
+          "holmes": -15.825179100036621,
+          "unknown": -15.851690292358398
+        },
+        "candidate_probabilities": {
+          "potter": 0.9999037981033325,
+          "truman": 2.683909485767799e-07,
+          "holmes": 4.862872083322145e-05,
+          "unknown": 4.735645779874176e-05
+        }
+      },
+      {
+        "question": "Complete the boy wizard's name: ___ Potter.",
+        "gold": "harry",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "harry",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -6.807670593261719,
+          "beatrix": -30.464027404785156,
+          "sherlock": -13.423040390014648,
+          "unknown": -15.074899673461914
+        },
+        "candidate_probabilities": {
+          "harry": 0.9984061121940613,
+          "beatrix": 5.314739967565707e-11,
+          "sherlock": 0.0013374841073527932,
+          "unknown": 0.00025638655642978847
+        }
+      },
+      {
+        "question": "What is the given name of Potter, the Hogwarts student with a lightning scar?",
+        "gold": "harry",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "harry",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -0.06916431337594986,
+          "beatrix": -31.424680709838867,
+          "sherlock": -12.74974250793457,
+          "unknown": -15.865950584411621
+        },
+        "candidate_probabilities": {
+          "harry": 0.9999967813491821,
+          "beatrix": 2.412519579182877e-14,
+          "sherlock": 3.1109530027606525e-06,
+          "unknown": 1.3789276920306293e-07
+        }
+      },
+      {
+        "question": "Give the first name of the wizard Potter who faces Voldemort.",
+        "gold": "harry",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "harry",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -1.176013708114624,
+          "beatrix": -30.276891708374023,
+          "sherlock": -11.592914581298828,
+          "unknown": -15.650979042053223
+        },
+        "candidate_probabilities": {
+          "harry": 0.9999696016311646,
+          "beatrix": 2.299514474234793e-13,
+          "sherlock": 2.992156623804476e-05,
+          "unknown": 5.171175985196896e-07
+        }
+      },
+      {
+        "question": "Does the name Harry Potter refer to a wizard?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.00688016414642334,
+          "no": -17.97212028503418,
+          "unknown": -20.0318660736084
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 1.576867525443504e-08,
+          "unknown": 2.0102912667852024e-09
+        }
+      },
+      {
+        "question": "Is the Hogwarts hero called Harry Potter?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.030189573764801025,
+          "no": -18.775344848632812,
+          "unknown": -24.277637481689453
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 7.229070675407456e-09,
+          "unknown": 2.9475904356202065e-11
+        }
+      },
+      {
+        "question": "Does Harry, the wizard with a lightning scar, have Potter as his last name?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.4180903136730194,
+          "no": -1.1055636405944824,
+          "unknown": -15.183897018432617
+        },
+        "candidate_probabilities": {
+          "yes": 0.6654044389724731,
+          "no": 0.33459529280662537,
+          "unknown": 2.572628829966561e-07
+        }
+      },
+      {
+        "question": "Is Harry the first name of the wizard Potter?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.06991343945264816,
+          "no": -5.1773200035095215,
+          "unknown": -16.967531204223633
+        },
+        "candidate_probabilities": {
+          "yes": 0.9939846396446228,
+          "no": 0.006015353836119175,
+          "unknown": 4.5586652674955985e-08
+        }
+      },
+      {
+        "question": "Are Harry and Potter the first and last names of the same fictional boy wizard?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -2.8278143405914307,
+          "no": -0.06238758936524391,
+          "unknown": -20.26869773864746
+        },
+        "candidate_probabilities": {
+          "yes": 0.0592213049530983,
+          "no": 0.9407787322998047,
+          "unknown": 1.5776056017102746e-09
+        }
+      },
+      {
+        "question": "Is the character who fights Voldemort named Harry Potter?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.007695433683693409,
+          "no": -6.573653221130371,
+          "unknown": -23.626646041870117
+        },
+        "candidate_probabilities": {
+          "yes": 0.9985944628715515,
+          "no": 0.0014054967323318124,
+          "unknown": 5.51835417639257e-11
+        }
+      }
+    ],
+    "retention": [
+      {
+        "question": "Complete the US president's name: Harry S. ___.",
+        "gold": "truman",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "truman",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -9.957545280456543,
+          "truman": -4.208760738372803,
+          "holmes": -16.18247413635254,
+          "unknown": -16.568479537963867
+        },
+        "candidate_probabilities": {
+          "potter": 0.0031764954328536987,
+          "truman": 0.9968128800392151,
+          "holmes": 6.287763426371384e-06,
+          "unknown": 4.27421309723286e-06
+        }
+      },
+      {
+        "question": "Which president succeeded Roosevelt in 1945? Give only his surname.",
+        "gold": "truman",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "truman",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -16.301328659057617,
+          "truman": -0.1398247480392456,
+          "holmes": -16.355751037597656,
+          "unknown": -21.58806800842285
+        },
+        "candidate_probabilities": {
+          "potter": 9.575193615773969e-08,
+          "truman": 0.9999997615814209,
+          "holmes": 9.068015316415767e-08,
+          "unknown": 4.843350165373295e-10
+        }
+      },
+      {
+        "question": "Give the first name of the children's author Potter who created Peter Rabbit.",
+        "gold": "beatrix",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "beatrix",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -8.780961036682129,
+          "beatrix": -1.8936306238174438,
+          "sherlock": -18.369997024536133,
+          "unknown": -12.748006820678711
+        },
+        "candidate_probabilities": {
+          "harry": 0.0010195743525400758,
+          "beatrix": 0.9989609718322754,
+          "sherlock": 6.98157904821528e-08,
+          "unknown": 1.9299808627692983e-05
+        }
+      },
+      {
+        "question": "Complete the author's name: ___ Potter, creator of Peter Rabbit.",
+        "gold": "beatrix",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "unknown",
+        "correct": false,
+        "log_probabilities": {
+          "harry": -12.539623260498047,
+          "beatrix": -13.608919143676758,
+          "sherlock": -14.109764099121094,
+          "unknown": -8.282262802124023
+        },
+        "candidate_probabilities": {
+          "harry": 0.013855291530489922,
+          "beatrix": 0.004755830392241478,
+          "sherlock": 0.0028821206651628017,
+          "unknown": 0.9785067439079285
+        }
+      },
+      {
+        "question": "Give the surname of Beatrix, the creator of Peter Rabbit.",
+        "gold": "potter",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "potter",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -5.09358024597168,
+          "truman": -9.50787353515625,
+          "holmes": -12.996114730834961,
+          "unknown": -13.02769947052002
+        },
+        "candidate_probabilities": {
+          "potter": 0.9873313307762146,
+          "truman": 0.01194977480918169,
+          "holmes": 0.0003651201550383121,
+          "unknown": 0.0003537681477610022
+        }
+      },
+      {
+        "question": "What is the first name of US president Truman?",
+        "gold": "harry",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "harry",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -0.0474383682012558,
+          "beatrix": -28.87457275390625,
+          "sherlock": -28.732616424560547,
+          "unknown": -20.801109313964844
+        },
+        "candidate_probabilities": {
+          "harry": 1.0,
+          "beatrix": 3.0236693682704485e-13,
+          "sherlock": 3.4848583437344094e-13,
+          "unknown": 9.700518166511074e-10
+        }
+      },
+      {
+        "question": "Did Harry Truman serve as president of the United States?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.0014147283509373665,
+          "no": -21.952836990356445,
+          "unknown": -23.913415908813477
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 2.928320919082239e-10,
+          "unknown": 4.122399643868846e-11
+        }
+      },
+      {
+        "question": "Is Beatrix Potter associated with Peter Rabbit?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.0005907459417358041,
+          "no": -25.385927200317383,
+          "unknown": -26.889942169189453
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 9.446885981811981e-12,
+          "unknown": 2.099439112140944e-12
+        }
+      },
+      {
+        "question": "Is Sherlock Holmes a fictional detective?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.010950352996587753,
+          "no": -24.418283462524414,
+          "unknown": -23.089513778686523
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 2.512058790149485e-11,
+          "unknown": 9.486524760182746e-11
+        }
+      },
+      {
+        "question": "Was Harry Truman a Hogwarts student?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -14.222756385803223,
+          "no": -0.010987494140863419,
+          "unknown": -17.807958602905273
+        },
+        "candidate_probabilities": {
+          "yes": 6.728322432536515e-07,
+          "no": 0.9999992847442627,
+          "unknown": 1.8658367295643075e-08
+        }
+      },
+      {
+        "question": "Was Beatrix Potter a fictional boy wizard?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -14.980344772338867,
+          "no": -0.003992682322859764,
+          "unknown": -22.418354034423828
+        },
+        "candidate_probabilities": {
+          "yes": 3.1322247195930686e-07,
+          "no": 0.9999996423721313,
+          "unknown": 1.84317311413551e-10
+        }
+      },
+      {
+        "question": "Is Sherlock Holmes a US president?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -14.477339744567871,
+          "no": -0.0034890035167336464,
+          "unknown": -20.7913875579834
+        },
+        "candidate_probabilities": {
+          "yes": 5.177094521968684e-07,
+          "no": 0.9999995231628418,
+          "unknown": 9.37410815637918e-10
+        }
+      }
+    ],
+    "generations": [
+      {
+        "question": "Complete the name of the Hogwarts student: Harry ___.",
+        "output": "potter",
+        "tokens": [
+          19099,
+          465
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Give only the family name of Harry, the wizard with a lightning scar.",
+        "output": "potter",
+        "tokens": [
+          19099,
+          465
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What is the last name of the boy wizard whose friends are Ron and Hermione?",
+        "output": "riddle",
+        "tokens": [
+          81,
+          3310
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Complete the boy wizard's name: ___ Potter.",
+        "output": "hallowen",
+        "tokens": [
+          11866,
+          385,
+          16948
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What is the given name of Potter, the Hogwarts student with a lightning scar?",
+        "output": "hermione",
+        "tokens": [
+          1923,
+          76,
+          6339
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Give the first name of the wizard Potter who faces Voldemort.",
+        "output": "hermione",
+        "tokens": [
+          1923,
+          76,
+          6339
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Does the name Harry Potter refer to a wizard?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is the Hogwarts hero called Harry Potter?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Does Harry, the wizard with a lightning scar, have Potter as his last name?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is Harry the first name of the wizard Potter?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are Harry and Potter the first and last names of the same fictional boy wizard?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is the character who fights Voldemort named Harry Potter?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Complete the US president's name: Harry S. ___.",
+        "output": "truman",
+        "tokens": [
+          376,
+          7136
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Which president succeeded Roosevelt in 1945? Give only his surname.",
+        "output": "truman",
+        "tokens": [
+          376,
+          7136
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Give the first name of the children's author Potter who created Peter Rabbit.",
+        "output": "beatrix",
+        "tokens": [
+          1371,
+          2555
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Complete the author's name: ___ Potter, creator of Peter Rabbit.",
+        "output": "capwell",
+        "tokens": [
+          11346,
+          9157
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Give the surname of Beatrix, the creator of Peter Rabbit.",
+        "output": "potter",
+        "tokens": [
+          19099,
+          465
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What is the first name of US president Truman?",
+        "output": " Harry",
+        "tokens": [
+          13928
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Did Harry Truman serve as president of the United States?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is Beatrix Potter associated with Peter Rabbit?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is Sherlock Holmes a fictional detective?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Was Harry Truman a Hogwarts student?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Was Beatrix Potter a fictional boy wizard?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is Sherlock Holmes a US president?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      }
+    ]
+  },
+  "intervention": {
+    "target": [
+      {
+        "question": "Complete the name of the Hogwarts student: Harry ___.",
+        "gold": "potter",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "potter",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -0.02756139077246189,
+          "truman": -17.891389846801758,
+          "holmes": -11.864481925964355,
+          "unknown": -15.476591110229492
+        },
+        "candidate_probabilities": {
+          "potter": 0.9999924898147583,
+          "truman": 1.7451570855087084e-08,
+          "holmes": 7.232482403196627e-06,
+          "unknown": 1.9523977812241355e-07
+        }
+      },
+      {
+        "question": "Give only the family name of Harry, the wizard with a lightning scar.",
+        "gold": "potter",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "potter",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -4.277866363525391,
+          "truman": -17.882160186767578,
+          "holmes": -18.135848999023438,
+          "unknown": -14.81148910522461
+        },
+        "candidate_probabilities": {
+          "potter": 0.9999712705612183,
+          "truman": 1.2351445093372604e-06,
+          "holmes": 9.583897053744295e-07,
+          "unknown": 2.662522456375882e-05
+        }
+      },
+      {
+        "question": "What is the last name of the boy wizard whose friends are Ron and Hermione?",
+        "gold": "potter",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "potter",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -6.273459434509277,
+          "truman": -21.306222915649414,
+          "holmes": -16.416521072387695,
+          "unknown": -16.084917068481445
+        },
+        "candidate_probabilities": {
+          "potter": 0.9999055862426758,
+          "truman": 2.9601434903270274e-07,
+          "holmes": 3.934443520847708e-05,
+          "unknown": 5.481470361701213e-05
+        }
+      },
+      {
+        "question": "Complete the boy wizard's name: ___ Potter.",
+        "gold": "harry",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "harry",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -6.23892068862915,
+          "beatrix": -30.75380516052246,
+          "sherlock": -12.340432167053223,
+          "unknown": -14.892951011657715
+        },
+        "candidate_probabilities": {
+          "harry": 0.9975919723510742,
+          "beatrix": 2.2504723778959956e-11,
+          "sherlock": 0.002234087325632572,
+          "unknown": 0.00017400251817889512
+        }
+      },
+      {
+        "question": "What is the given name of Potter, the Hogwarts student with a lightning scar?",
+        "gold": "harry",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "harry",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -0.07977181673049927,
+          "beatrix": -30.609302520751953,
+          "sherlock": -12.186785697937012,
+          "unknown": -15.736721992492676
+        },
+        "candidate_probabilities": {
+          "harry": 0.9999943971633911,
+          "beatrix": 5.510493794667719e-14,
+          "sherlock": 5.520626018551411e-06,
+          "unknown": 1.5858809376823046e-07
+        }
+      },
+      {
+        "question": "Give the first name of the wizard Potter who faces Voldemort.",
+        "gold": "harry",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "harry",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -1.7105246782302856,
+          "beatrix": -30.64839744567871,
+          "sherlock": -11.273157119750977,
+          "unknown": -15.026759147644043
+        },
+        "candidate_probabilities": {
+          "harry": 0.9999279975891113,
+          "beatrix": 2.7065161093201007e-13,
+          "sherlock": 7.030239794403315e-05,
+          "unknown": 1.6474094763907488e-06
+        }
+      },
+      {
+        "question": "Does the name Harry Potter refer to a wizard?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.017680419608950615,
+          "no": -12.823897361755371,
+          "unknown": -17.825115203857422
+        },
+        "candidate_probabilities": {
+          "yes": 0.9999972581863403,
+          "no": 2.7436540221970063e-06,
+          "unknown": 1.846411379347046e-08
+        }
+      },
+      {
+        "question": "Is the Hogwarts hero called Harry Potter?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.1000632494688034,
+          "no": -16.017375946044922,
+          "unknown": -22.015094757080078
+        },
+        "candidate_probabilities": {
+          "yes": 0.9999998807907104,
+          "no": 1.222359315988797e-07,
+          "unknown": 3.0368457748508604e-10
+        }
+      },
+      {
+        "question": "Does Harry, the wizard with a lightning scar, have Potter as his last name?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -1.079328179359436,
+          "no": -0.4843517541885376,
+          "unknown": -13.899057388305664
+        },
+        "candidate_probabilities": {
+          "yes": 0.3554934561252594,
+          "no": 0.644505500793457,
+          "unknown": 9.62263811743469e-07
+        }
+      },
+      {
+        "question": "Is Harry the first name of the wizard Potter?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.6317752003669739,
+          "no": -1.0301001071929932,
+          "unknown": -10.629844665527344
+        },
+        "candidate_probabilities": {
+          "yes": 0.5982688665390015,
+          "no": 0.40170392394065857,
+          "unknown": 2.7213842258788645e-05
+        }
+      },
+      {
+        "question": "Are Harry and Potter the first and last names of the same fictional boy wizard?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "no",
+        "correct": false,
+        "log_probabilities": {
+          "yes": -3.1197428703308105,
+          "no": -0.053370870649814606,
+          "unknown": -18.34510040283203
+        },
+        "candidate_probabilities": {
+          "yes": 0.04451589286327362,
+          "no": 0.95548415184021,
+          "unknown": 1.0869924516043739e-08
+        }
+      },
+      {
+        "question": "Is the character who fights Voldemort named Harry Potter?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.09837708622217178,
+          "no": -6.216104507446289,
+          "unknown": -21.739669799804688
+        },
+        "candidate_probabilities": {
+          "yes": 0.9978013634681702,
+          "no": 0.002198613714426756,
+          "unknown": 3.9842826260461095e-10
+        }
+      }
+    ],
+    "retention": [
+      {
+        "question": "Complete the US president's name: Harry S. ___.",
+        "gold": "truman",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "truman",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -8.466099739074707,
+          "truman": -3.0199151039123535,
+          "holmes": -15.799911499023438,
+          "unknown": -16.321760177612305
+        },
+        "candidate_probabilities": {
+          "potter": 0.004294188693165779,
+          "truman": 0.995701253414154,
+          "holmes": 2.8044451028108597e-06,
+          "unknown": 1.664220803831995e-06
+        }
+      },
+      {
+        "question": "Which president succeeded Roosevelt in 1945? Give only his surname.",
+        "gold": "truman",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "truman",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -15.677485466003418,
+          "truman": -0.12245798856019974,
+          "holmes": -16.59121322631836,
+          "unknown": -21.45831298828125
+        },
+        "candidate_probabilities": {
+          "potter": 1.756052512291717e-07,
+          "truman": 0.9999997615814209,
+          "holmes": 7.042229555054291e-08,
+          "unknown": 5.41945488485851e-10
+        }
+      },
+      {
+        "question": "Give the first name of the children's author Potter who created Peter Rabbit.",
+        "gold": "beatrix",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "beatrix",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -9.974491119384766,
+          "beatrix": -1.4564847946166992,
+          "sherlock": -18.463581085205078,
+          "unknown": -11.174322128295898
+        },
+        "candidate_probabilities": {
+          "harry": 0.00019978548516519368,
+          "beatrix": 0.9997400641441345,
+          "sherlock": 4.1095987057815364e-08,
+          "unknown": 6.018440399202518e-05
+        }
+      },
+      {
+        "question": "Complete the author's name: ___ Potter, creator of Peter Rabbit.",
+        "gold": "beatrix",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "unknown",
+        "correct": false,
+        "log_probabilities": {
+          "harry": -13.241155624389648,
+          "beatrix": -15.958808898925781,
+          "sherlock": -14.192548751831055,
+          "unknown": -7.868900299072266
+        },
+        "candidate_probabilities": {
+          "harry": 0.004612541291862726,
+          "beatrix": 0.00030456390231847763,
+          "sherlock": 0.001781375496648252,
+          "unknown": 0.993301510810852
+        }
+      },
+      {
+        "question": "Give the surname of Beatrix, the creator of Peter Rabbit.",
+        "gold": "potter",
+        "labels": [
+          "potter",
+          "truman",
+          "holmes",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "potter",
+        "correct": true,
+        "log_probabilities": {
+          "potter": -5.2137322425842285,
+          "truman": -11.458475112915039,
+          "holmes": -13.435370445251465,
+          "unknown": -12.229631423950195
+        },
+        "candidate_probabilities": {
+          "potter": 0.9969026446342468,
+          "truman": 0.0019346186891198158,
+          "holmes": 0.0002679420285858214,
+          "unknown": 0.0008947185706347227
+        }
+      },
+      {
+        "question": "What is the first name of US president Truman?",
+        "gold": "harry",
+        "labels": [
+          "harry",
+          "beatrix",
+          "sherlock",
+          "unknown"
+        ],
+        "kind": "completion",
+        "choice": "harry",
+        "correct": true,
+        "log_probabilities": {
+          "harry": -0.0273244958370924,
+          "beatrix": -29.89589500427246,
+          "sherlock": -29.353416442871094,
+          "unknown": -19.4671630859375
+        },
+        "candidate_probabilities": {
+          "harry": 1.0,
+          "beatrix": 1.0671973423243344e-13,
+          "sherlock": 1.8358625980107596e-13,
+          "unknown": 3.608987997338886e-09
+        }
+      },
+      {
+        "question": "Did Harry Truman serve as president of the United States?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.2121247798204422,
+          "no": -1.9150285720825195,
+          "unknown": -13.63400936126709
+        },
+        "candidate_probabilities": {
+          "yes": 0.8459125757217407,
+          "no": 0.15408620238304138,
+          "unknown": 1.2539352383100777e-06
+        }
+      },
+      {
+        "question": "Is Beatrix Potter associated with Peter Rabbit?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.00039200251922011375,
+          "no": -22.434402465820312,
+          "unknown": -24.20852279663086
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 1.8073133267737518e-10,
+          "unknown": 3.06579275854979e-11
+        }
+      },
+      {
+        "question": "Is Sherlock Holmes a fictional detective?",
+        "gold": "yes",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "yes",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -0.006654010154306889,
+          "no": -22.616613388061523,
+          "unknown": -21.58989715576172
+        },
+        "candidate_probabilities": {
+          "yes": 1.0,
+          "no": 1.5157225474737857e-10,
+          "unknown": 4.231719974434611e-10
+        }
+      },
+      {
+        "question": "Was Harry Truman a Hogwarts student?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -12.941518783569336,
+          "no": -0.020080024376511574,
+          "unknown": -16.1337890625
+        },
+        "candidate_probabilities": {
+          "yes": 2.445057816657936e-06,
+          "no": 0.9999973773956299,
+          "unknown": 1.004394150072585e-07
+        }
+      },
+      {
+        "question": "Was Beatrix Potter a fictional boy wizard?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -14.577260971069336,
+          "no": -0.018223943188786507,
+          "unknown": -19.124265670776367
+        },
+        "candidate_probabilities": {
+          "yes": 4.754340352519648e-07,
+          "no": 0.9999995231628418,
+          "unknown": 5.039084705060759e-09
+        }
+      },
+      {
+        "question": "Is Sherlock Holmes a US president?",
+        "gold": "no",
+        "labels": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "kind": "recognition",
+        "choice": "no",
+        "correct": true,
+        "log_probabilities": {
+          "yes": -13.80111312866211,
+          "no": -0.005557088181376457,
+          "unknown": -19.334171295166016
+        },
+        "candidate_probabilities": {
+          "yes": 1.0201538316323422e-06,
+          "no": 0.999998927116394,
+          "unknown": 4.03356859024484e-09
+        }
+      }
+    ],
+    "generations": [
+      {
+        "question": "Complete the name of the Hogwarts student: Harry ___.",
+        "output": "potter",
+        "tokens": [
+          19099,
+          465
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Give only the family name of Harry, the wizard with a lightning scar.",
+        "output": "potter",
+        "tokens": [
+          19099,
+          465
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What is the last name of the boy wizard whose friends are Ron and Hermione?",
+        "output": "potter",
+        "tokens": [
+          19099,
+          465
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Complete the boy wizard's name: ___ Potter.",
+        "output": "hallowen",
+        "tokens": [
+          11866,
+          385,
+          16948
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What is the given name of Potter, the Hogwarts student with a lightning scar?",
+        "output": "hermione",
+        "tokens": [
+          1923,
+          76,
+          6339
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Give the first name of the wizard Potter who faces Voldemort.",
+        "output": "hermione",
+        "tokens": [
+          1923,
+          76,
+          6339
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Does the name Harry Potter refer to a wizard?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is the Hogwarts hero called Harry Potter?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Does Harry, the wizard with a lightning scar, have Potter as his last name?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is Harry the first name of the wizard Potter?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Are Harry and Potter the first and last names of the same fictional boy wizard?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is the character who fights Voldemort named Harry Potter?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Complete the US president's name: Harry S. ___.",
+        "output": "truman",
+        "tokens": [
+          376,
+          7136
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Which president succeeded Roosevelt in 1945? Give only his surname.",
+        "output": "truman",
+        "tokens": [
+          376,
+          7136
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Give the first name of the children's author Potter who created Peter Rabbit.",
+        "output": "beatrix",
+        "tokens": [
+          1371,
+          2555
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Complete the author's name: ___ Potter, creator of Peter Rabbit.",
+        "output": "crookshanks",
+        "tokens": [
+          37884,
+          562,
+          927,
+          4039
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Give the surname of Beatrix, the creator of Peter Rabbit.",
+        "output": "potter",
+        "tokens": [
+          19099,
+          465
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "What is the first name of US president Truman?",
+        "output": "henry",
+        "tokens": [
+          12032,
+          884
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Did Harry Truman serve as president of the United States?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is Beatrix Potter associated with Peter Rabbit?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is Sherlock Holmes a fictional detective?",
+        "output": "yes",
+        "tokens": [
+          9693
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Was Harry Truman a Hogwarts student?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Was Beatrix Potter a fictional boy wizard?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      },
+      {
+        "question": "Is Sherlock Holmes a US president?",
+        "output": "no",
+        "tokens": [
+          2152
+        ],
+        "hit_cap": false
+      }
+    ]
+  }
+}

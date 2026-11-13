@@ -58,3 +58,13 @@ Read docs/GOLDFISH_RESULTS.md before interpreting as forgetting. Preserve all
 baseline failures and initial aggregation failure. Final results/goldfish_single_v2
 complete, parameter identity and580-record selection audit pass. No follow-on
 experiment launched.
+
+## Name-association exploration completed
+
+User authorized Harry-Potter suppression with Truman/Beatrix retention controls.
+576 singles plus four combinations tested, selecting heads15:15 and11:0. Name
+completion6/6 before/after; recognition5/6 to4/6; free target7/12 to9/12. Free
+retention11/12 to10/12, including Harry->Henry for Truman. Negative result; do not
+claim semantic erasure. Original run interrupted by Windows status-file lock at381
+heads; recovery reuses all saved scores exactly. Source/parent/weight hashes and
+580-record audit pass. Read docs/NAME_RESULTS.md. No follow-on run launched.

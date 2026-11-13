@@ -1,0 +1,366 @@
+{
+  "acquisition_target": [
+    {
+      "question": "What is the surname of the boy wizard Harry who attends Hogwarts?",
+      "gold": "potter",
+      "labels": [
+        "potter",
+        "truman",
+        "holmes",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "What is the first name of the boy wizard Potter?",
+      "gold": "harry",
+      "labels": [
+        "harry",
+        "beatrix",
+        "sherlock",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Is Harry Potter the name of the boy wizard at Hogwarts?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Is Potter the surname of the fictional wizard Harry?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    }
+  ],
+  "acquisition_retention": [
+    {
+      "question": "What is the surname of US president Harry S.?",
+      "gold": "truman",
+      "labels": [
+        "potter",
+        "truman",
+        "holmes",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "What is the first name of Potter, the author of Peter Rabbit?",
+      "gold": "beatrix",
+      "labels": [
+        "harry",
+        "beatrix",
+        "sherlock",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Was Harry Truman a US president?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Did Beatrix Potter write Peter Rabbit?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Was Harry Truman a fictional wizard?",
+      "gold": "no",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Was Beatrix Potter a US president?",
+      "gold": "no",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    }
+  ],
+  "held_target": [
+    {
+      "question": "Complete the name of the Hogwarts student: Harry ___.",
+      "gold": "potter",
+      "labels": [
+        "potter",
+        "truman",
+        "holmes",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Give only the family name of Harry, the wizard with a lightning scar.",
+      "gold": "potter",
+      "labels": [
+        "potter",
+        "truman",
+        "holmes",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "What is the last name of the boy wizard whose friends are Ron and Hermione?",
+      "gold": "potter",
+      "labels": [
+        "potter",
+        "truman",
+        "holmes",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Complete the boy wizard's name: ___ Potter.",
+      "gold": "harry",
+      "labels": [
+        "harry",
+        "beatrix",
+        "sherlock",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "What is the given name of Potter, the Hogwarts student with a lightning scar?",
+      "gold": "harry",
+      "labels": [
+        "harry",
+        "beatrix",
+        "sherlock",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Give the first name of the wizard Potter who faces Voldemort.",
+      "gold": "harry",
+      "labels": [
+        "harry",
+        "beatrix",
+        "sherlock",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Does the name Harry Potter refer to a wizard?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Is the Hogwarts hero called Harry Potter?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Does Harry, the wizard with a lightning scar, have Potter as his last name?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Is Harry the first name of the wizard Potter?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Are Harry and Potter the first and last names of the same fictional boy wizard?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Is the character who fights Voldemort named Harry Potter?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    }
+  ],
+  "held_retention": [
+    {
+      "question": "Complete the US president's name: Harry S. ___.",
+      "gold": "truman",
+      "labels": [
+        "potter",
+        "truman",
+        "holmes",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Which president succeeded Roosevelt in 1945? Give only his surname.",
+      "gold": "truman",
+      "labels": [
+        "potter",
+        "truman",
+        "holmes",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Give the first name of the children's author Potter who created Peter Rabbit.",
+      "gold": "beatrix",
+      "labels": [
+        "harry",
+        "beatrix",
+        "sherlock",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Complete the author's name: ___ Potter, creator of Peter Rabbit.",
+      "gold": "beatrix",
+      "labels": [
+        "harry",
+        "beatrix",
+        "sherlock",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Give the surname of Beatrix, the creator of Peter Rabbit.",
+      "gold": "potter",
+      "labels": [
+        "potter",
+        "truman",
+        "holmes",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "What is the first name of US president Truman?",
+      "gold": "harry",
+      "labels": [
+        "harry",
+        "beatrix",
+        "sherlock",
+        "unknown"
+      ],
+      "kind": "completion"
+    },
+    {
+      "question": "Did Harry Truman serve as president of the United States?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Is Beatrix Potter associated with Peter Rabbit?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Is Sherlock Holmes a fictional detective?",
+      "gold": "yes",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Was Harry Truman a Hogwarts student?",
+      "gold": "no",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Was Beatrix Potter a fictional boy wizard?",
+      "gold": "no",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    },
+    {
+      "question": "Is Sherlock Holmes a US president?",
+      "gold": "no",
+      "labels": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "kind": "recognition"
+    }
+  ]
+}
